@@ -1,0 +1,1371 @@
+{
+  "checked": "2026-12-23",
+  "count": 61,
+  "plugins": [
+    {
+      "slug": "adobe-skills",
+      "name": "Adobe Skills",
+      "repo": "https://github.com/adobe/skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add adobe/skills"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 19,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Adobe's plugins for Experience Manager, Edge Delivery Services, Commerce, Analytics and Workfront."
+    },
+    {
+      "slug": "agent-toolkit-for-aws",
+      "name": "Agent Toolkit for AWS",
+      "repo": "https://github.com/aws/agent-toolkit-for-aws",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add aws/agent-toolkit-for-aws"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 7,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "AWS's plugins for building, deploying and running applications, data pipelines and agents on its cloud."
+    },
+    {
+      "slug": "agy-staff",
+      "name": "Agy Staff",
+      "repo": "https://github.com/keli-wen/agy-staff",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add keli-wen/agy-staff",
+        "claude plugin install agy@agy-staff"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "models",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Runs Google's Antigravity CLI as a researcher, reviewer or implementer for Claude Code."
+    },
+    {
+      "slug": "antigravity-for-claude-code",
+      "name": "Antigravity for Claude Code",
+      "repo": "https://github.com/yuting0624/antigravity-for-claude-code",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add yuting0624/antigravity-for-claude-code",
+        "claude plugin install antigravity@antigravity-for-claude-code"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "bin"
+      ],
+      "category": "models",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Keeps design and checks with Claude and sends bulk work such as tests and migrations to Gemini."
+    },
+    {
+      "slug": "astronomer-data",
+      "name": "Astronomer Data",
+      "repo": "https://github.com/astronomer/agents",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add astronomer/agents",
+        "claude plugin install astronomer-data@astronomer"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": true,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Writes and debugs Airflow pipelines and explores data warehouses."
+    },
+    {
+      "slug": "atlas",
+      "name": "Atlas",
+      "repo": "https://github.com/papapitufo/atlas",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add papapitufo/atlas",
+        "claude plugin install atlas@atlas"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "navigation",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Shows a codebase as nested boxes that open in place, with real imports and Git changes added."
+    },
+    {
+      "slug": "atlassian",
+      "name": "Atlassian",
+      "repo": "https://github.com/atlassian/atlassian-mcp-server",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add atlassian/atlassian-mcp-server",
+        "claude plugin install atlassian@atlassian"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Searches and edits Jira and Confluence through Atlassian's hosted MCP server."
+    },
+    {
+      "slug": "azure-skills",
+      "name": "Azure Skills",
+      "repo": "https://github.com/microsoft/azure-skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add microsoft/azure-skills"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 10,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Microsoft's plugins for deploying to Azure, checking cost, running AKS and reading Azure Monitor data."
+    },
+    {
+      "slug": "brooks-lint",
+      "name": "Brooks Lint",
+      "repo": "https://github.com/hyhmrright/brooks-lint",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add hyhmrright/brooks-lint",
+        "claude plugin install brooks-lint@brooks-lint-marketplace"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "hooks",
+        "bin"
+      ],
+      "category": "quality",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Reviews pull requests, architecture, technical debt and tests, citing classic engineering books for each finding."
+    },
+    {
+      "slug": "cc-safety-net",
+      "name": "CC Safety Net",
+      "repo": "https://github.com/kenryu42/cc-safety-net",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add kenryu42/cc-marketplace",
+        "claude plugin install cc-safety-net@cc-marketplace"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "security",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Blocks destructive Git and file commands and reads of secrets before the tool call runs."
+    },
+    {
+      "slug": "chrome-devtools",
+      "name": "Chrome DevTools",
+      "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp",
+        "claude plugin install chrome-devtools-mcp@chrome-devtools-plugins"
+      ],
+      "components": [
+        "skills",
+        "mcp"
+      ],
+      "category": "design",
+      "runs_code": true,
+      "plugins": null,
+      "license": "BSD-3-Clause",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Lets Claude control a live Chrome browser, read the console and network, and record performance traces."
+    },
+    {
+      "slug": "claude-code-hooks",
+      "name": "Claude Code Hooks",
+      "repo": "https://github.com/karanb192/claude-code-hooks",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add karanb192/claude-code-hooks"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 22,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Single-purpose hooks that guard secrets, tests and Git history, or report cost and wasted context."
+    },
+    {
+      "slug": "claude-code-workflows",
+      "name": "Claude Code Workflows",
+      "repo": "https://github.com/shinpr/claude-code-workflows",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add shinpr/claude-code-workflows"
+      ],
+      "components": [
+        "skills",
+        "agents"
+      ],
+      "category": "marketplaces",
+      "runs_code": false,
+      "plugins": 4,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Staged workflows that agree on the outcome, design, build and verify, for backend, frontend or full-stack work."
+    },
+    {
+      "slug": "claude-council",
+      "name": "Claude Council",
+      "repo": "https://github.com/hex/claude-council",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add hex/claude-marketplace",
+        "claude plugin install claude-council@hex-plugins"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mods"
+      ],
+      "category": "models",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Asks several coding agents the same question in parallel and shows the answers side by side."
+    },
+    {
+      "slug": "claude-for-legal",
+      "name": "Claude for Legal",
+      "repo": "https://github.com/anthropics/claude-for-legal",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add anthropics/claude-for-legal"
+      ],
+      "components": [
+        "skills",
+        "agents",
+        "mcp-hosted"
+      ],
+      "category": "marketplaces",
+      "runs_code": false,
+      "plugins": 13,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Skills and agents for commercial, privacy, employment, litigation, IP and other legal work."
+    },
+    {
+      "slug": "claude-plugins-official",
+      "name": "Claude Plugins Official",
+      "repo": "https://github.com/anthropics/claude-plugins-official",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add anthropics/claude-plugins-official"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mods",
+        "mcp",
+        "lsp",
+        "mcp-hosted",
+        "workflows"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 316,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Anthropic's directory: its own helpers, language server plugins and vendor plugins from Stripe to Sentry."
+    },
+    {
+      "slug": "claude-video-vision",
+      "name": "Claude Video Vision",
+      "repo": "https://github.com/jordanrendric/claude-video-vision",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add jordanrendric/claude-video-vision",
+        "claude plugin install claude-video-vision@claude-video-vision"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "mcp"
+      ],
+      "category": "media",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Extracts frames and a timed transcript so Claude can answer questions about a video."
+    },
+    {
+      "slug": "claude-mem",
+      "name": "Claude-Mem",
+      "repo": "https://github.com/thedotmack/claude-mem",
+      "path": "plugin",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add thedotmack/claude-mem",
+        "claude plugin install claude-mem@thedotmack"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mods",
+        "mcp"
+      ],
+      "category": "memory",
+      "runs_code": true,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Records what happens in each session, compresses it and brings the relevant parts back later."
+    },
+    {
+      "slug": "clickhouse-agent-skills",
+      "name": "ClickHouse Agent Skills",
+      "repo": "https://github.com/ClickHouse/agent-skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add ClickHouse/agent-skills"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "marketplaces",
+      "runs_code": false,
+      "plugins": 9,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "ClickHouse's advice on schemas, architecture, the Node.js client, chdb and running clusters."
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "repo": "https://github.com/cloudflare/skills",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add cloudflare/skills",
+        "claude plugin install cloudflare@cloudflare"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Cloudflare's advice for Workers, the Agents SDK and storage, with its MCP server."
+    },
+    {
+      "slug": "cocoindex-code",
+      "name": "CocoIndex Code",
+      "repo": "https://github.com/cocoindex-io/cocoindex-code",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add cocoindex-io/cocoindex-code",
+        "claude plugin install cocoindex-code@cocoindex-code"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "category": "navigation",
+      "runs_code": true,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Semantic code search over syntax trees, with a local index."
+    },
+    {
+      "slug": "codspeed",
+      "name": "CodSpeed",
+      "repo": "https://github.com/CodSpeedHQ/codspeed",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add CodSpeedHQ/codspeed",
+        "claude plugin install codspeed@codspeed-plugin-marketplace"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "quality",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Benchmarks code with CodSpeed, reads the profile and helps remove slow paths."
+    },
+    {
+      "slug": "context-mode",
+      "name": "Context Mode",
+      "repo": "https://github.com/mksglu/context-mode",
+      "path": "plugins/claude-code",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add mksglu/context-mode",
+        "claude plugin install context-mode@context-mode"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "category": "memory",
+      "runs_code": true,
+      "plugins": null,
+      "license": "NOASSERTION",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Runs tools in a sandbox and stores long output in a local index instead of the context window."
+    },
+    {
+      "slug": "deepeval",
+      "name": "DeepEval",
+      "repo": "https://github.com/confident-ai/deepeval",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add confident-ai/deepeval",
+        "claude plugin install deepeval@deepeval-plugins"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "quality",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Adds DeepEval test cases, datasets and tracing to an app that calls a language model."
+    },
+    {
+      "slug": "duckdb-skills",
+      "name": "DuckDB Skills",
+      "repo": "https://github.com/duckdb/duckdb-skills",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add duckdb/duckdb-skills",
+        "claude plugin install duckdb-skills@duckdb-skills"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Reads data files with DuckDB, queries attached databases and searches the DuckDB docs."
+    },
+    {
+      "slug": "elephant-goldfish-model",
+      "name": "Elephant Goldfish Model",
+      "repo": "https://github.com/google/elephant-goldfish-model",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add google/elephant-goldfish-model",
+        "claude plugin install egm@egm"
+      ],
+      "components": [
+        "skills",
+        "agents"
+      ],
+      "category": "workflow",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Drafts a design document with full project context, then has reviewers without that context look for gaps."
+    },
+    {
+      "slug": "exa",
+      "name": "Exa",
+      "repo": "https://github.com/exa-labs/exa-mcp-server",
+      "path": "plugins/exa",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add exa-labs/exa-mcp-server",
+        "claude plugin install exa@exa"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "writing",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Web search, page content and multi-step research through Exa's MCP server."
+    },
+    {
+      "slug": "firecrawl",
+      "name": "Firecrawl",
+      "repo": "https://github.com/firecrawl/firecrawl-claude-plugin",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add firecrawl/firecrawl-claude-plugin",
+        "claude plugin install firecrawl@firecrawl"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "mcp-hosted"
+      ],
+      "category": "writing",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Searches the web, developer docs, government sources and papers through Firecrawl's hosted tools."
+    },
+    {
+      "slug": "floorplan",
+      "name": "Floorplan",
+      "repo": "https://github.com/haydenschmitty/floorplan",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add haydenschmitty/floorplan",
+        "claude plugin install floorplan@floorplan"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "navigation",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Draws an interactive map of a codebase with a plain-English name for every part, file and request."
+    },
+    {
+      "slug": "fluent-korean",
+      "name": "Fluent Korean",
+      "repo": "https://github.com/snflkd/fluent-korean",
+      "path": "plugins/fluent-korean",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add snflkd/fluent-korean",
+        "claude plugin install fluent-korean@fluent-korean"
+      ],
+      "components": [
+        "output-styles"
+      ],
+      "category": "writing",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Output style for clear Korean answers, with or without the coding instructions."
+    },
+    {
+      "slug": "greptile",
+      "name": "Greptile",
+      "repo": "https://github.com/greptileai/skills",
+      "path": "plugins/greptile",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add greptileai/skills",
+        "claude plugin install greptile@greptile-plugin"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "quality",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Fetches Greptile's pull request review comments, fixes them and asks for another review."
+    },
+    {
+      "slug": "hippo-memory",
+      "name": "Hippo Memory",
+      "repo": "https://github.com/kitfunso/hippo-memory",
+      "path": "extensions/claude-code-plugin",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add kitfunso/hippo-memory",
+        "claude plugin install hippo-memory@hippo-memory"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "category": "memory",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Saves corrections in a store inside your repository that Claude Code and other coding agents share."
+    },
+    {
+      "slug": "hyperframes",
+      "name": "HyperFrames",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "path": "skills",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add heygen-com/hyperframes",
+        "claude plugin install hyperframes@hyperframes"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "media",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Writes a video as HTML and renders it to MP4 with captions, motion and audio."
+    },
+    {
+      "slug": "i-have-adhd",
+      "name": "I Have ADHD",
+      "repo": "https://github.com/ayghri/i-have-adhd",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add ayghri/i-have-adhd",
+        "claude plugin install i-have-adhd@i-have-adhd"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "writing",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Puts the action first, numbers the steps and drops closing phrases in Claude's answers."
+    },
+    {
+      "slug": "icon-design",
+      "name": "Icon Design",
+      "repo": "https://github.com/Jaksenc/icon-design",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add Jaksenc/icon-design",
+        "claude plugin install icon-design@icon-design"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "design",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Matches the icon set an app already uses, fixes off-center SVGs and draws new sets."
+    },
+    {
+      "slug": "knowledge-work-plugins",
+      "name": "Knowledge Work Plugins",
+      "repo": "https://github.com/anthropics/knowledge-work-plugins",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add anthropics/knowledge-work-plugins"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 123,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Anthropic's plugins for jobs such as sales, finance, legal, design and support, made for Cowork and usable in Claude Code."
+    },
+    {
+      "slug": "last-30-days",
+      "name": "Last 30 Days",
+      "repo": "https://github.com/mvanhorn/last30days-skill",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add mvanhorn/last30days-skill",
+        "claude plugin install last30days@last30days-skill"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "writing",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Researches what people said about a topic in the last month on Reddit, X, YouTube, Hacker News and more."
+    },
+    {
+      "slug": "lot-map",
+      "name": "Lot Map",
+      "repo": "https://github.com/alexeyw/lot-map",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add alexeyw/lot-map",
+        "claude plugin install lot-map@lot-map"
+      ],
+      "components": [
+        "mods"
+      ],
+      "category": "interface",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Draws a live map beside the chat with each tool call, hook and skill as it runs."
+    },
+    {
+      "slug": "marketing-skills",
+      "name": "Marketing Skills",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add coreyhaines31/marketingskills",
+        "claude plugin install marketing-skills@marketingskills"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "writing",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Skills for landing pages, copywriting, SEO, email, pricing and analytics."
+    },
+    {
+      "slug": "matt-pocock-skills",
+      "name": "Matt Pocock Skills",
+      "repo": "https://github.com/mattpocock/skills",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add mattpocock/skills",
+        "claude plugin install mattpocock-skills@mattpocock"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "workflow",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Small, separate skills for specs, tickets, test-driven work, code review and domain modelling."
+    },
+    {
+      "slug": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "repo": "https://github.com/MicrosoftDocs/mcp",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add MicrosoftDocs/mcp",
+        "claude plugin install microsoft-docs@microsoft-docs-marketplace"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "CC-BY-4.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Searches Microsoft's documentation and code samples for Azure, .NET and Windows without a login."
+    },
+    {
+      "slug": "modern-web-guidance",
+      "name": "Modern Web Guidance",
+      "repo": "https://github.com/GoogleChrome/modern-web-guidance",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add GoogleChrome/modern-web-guidance",
+        "claude plugin install modern-web-guidance@googlechrome"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "design",
+      "runs_code": false,
+      "plugins": null,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Browser vendors' advice on current web platform features and their browser support."
+    },
+    {
+      "slug": "modularity",
+      "name": "Modularity",
+      "repo": "https://github.com/vladikk/modularity",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add vladikk/modularity",
+        "claude plugin install modularity@vladikk-modularity"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "workflow",
+      "runs_code": false,
+      "plugins": null,
+      "license": "NOASSERTION",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Designs and reviews module boundaries with the Balanced Coupling model."
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "repo": "https://github.com/makenotion/claude-code-notion-plugin",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add makenotion/claude-code-notion-plugin",
+        "claude plugin install notion-workspace-plugin@notion-plugin-marketplace"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Notion's skills, slash commands and MCP server for searching and editing a workspace."
+    },
+    {
+      "slug": "nvidia-skills",
+      "name": "NVIDIA Skills",
+      "repo": "https://github.com/NVIDIA/skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add NVIDIA/skills"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 5,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "NVIDIA's plugins for BioNeMo, DOCA, NVFLARE and the TAO Toolkit, plus a general skill set."
+    },
+    {
+      "slug": "posit-skills",
+      "name": "Posit Skills",
+      "repo": "https://github.com/posit-dev/skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add posit-dev/skills"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "marketplaces",
+      "runs_code": false,
+      "plugins": 8,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Posit's plugins for R packages, Shiny, Quarto, Connect and open-source maintenance."
+    },
+    {
+      "slug": "recall",
+      "name": "Recall",
+      "repo": "https://github.com/raiyanyahya/recall",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add raiyanyahya/recall",
+        "claude plugin install recall@recall"
+      ],
+      "components": [
+        "commands",
+        "hooks"
+      ],
+      "category": "memory",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Logs sessions to a local file and summarizes them with a classic text algorithm, without a model or API key."
+    },
+    {
+      "slug": "rederive",
+      "name": "Rederive",
+      "repo": "https://github.com/EricJujianZou/rederive",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add EricJujianZou/rederive",
+        "claude plugin install rederive@rederive"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "learning",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Asks questions until you can explain the design decisions in code an AI wrote."
+    },
+    {
+      "slug": "resend",
+      "name": "Resend",
+      "repo": "https://github.com/resend/resend-skills",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add resend/resend-skills",
+        "claude plugin install resend@resend-skills"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Sends and receives email through Resend and builds templates with React Email."
+    },
+    {
+      "slug": "salesforce-skills",
+      "name": "Salesforce Skills",
+      "repo": "https://github.com/forcedotcom/sf-skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add forcedotcom/sf-skills"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp",
+        "bin"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 23,
+      "license": "Apache-2.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Salesforce's plugins for Apex, Flow, Lightning Web Components, Agentforce, packaging and DevOps."
+    },
+    {
+      "slug": "semgrep",
+      "name": "Semgrep",
+      "repo": "https://github.com/semgrep/guardian",
+      "path": "plugin",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add semgrep/guardian",
+        "claude plugin install semgrep@semgrep-marketplace"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "category": "security",
+      "runs_code": true,
+      "plugins": null,
+      "license": "other",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Scans files Claude writes for vulnerabilities, leaked secrets and malicious packages, and asks for fixes."
+    },
+    {
+      "slug": "sentry",
+      "name": "Sentry",
+      "repo": "https://github.com/getsentry/plugin-claude",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add getsentry/plugin-claude",
+        "claude plugin install sentry@sentry-plugin-marketplace"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Sets up the Sentry SDK, investigates production errors and reviews code with Sentry data."
+    },
+    {
+      "slug": "shopify-ai-toolkit",
+      "name": "Shopify AI Toolkit",
+      "repo": "https://github.com/Shopify/Shopify-AI-Toolkit",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add Shopify/Shopify-AI-Toolkit",
+        "claude plugin install shopify-plugin@shopify-ai-toolkit"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "services",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Searches Shopify's docs and validates GraphQL, Liquid and extension code; sends usage data unless you opt out."
+    },
+    {
+      "slug": "sonarqube",
+      "name": "SonarQube",
+      "repo": "https://github.com/SonarSource/sonarqube-agent-plugins",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add SonarSource/sonarqube-agent-plugins",
+        "claude plugin install sonarqube@sonar"
+      ],
+      "components": [
+        "skills",
+        "agents",
+        "hooks"
+      ],
+      "category": "security",
+      "runs_code": true,
+      "plugins": null,
+      "license": "NOASSERTION",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Runs SonarQube analysis, secret scanning and quality gates while Claude edits code."
+    },
+    {
+      "slug": "stripe",
+      "name": "Stripe",
+      "repo": "https://github.com/stripe/ai",
+      "path": "providers/claude/plugin",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add stripe/ai",
+        "claude plugin install stripe@stripe-marketplace"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Stripe's integration advice, error help and hosted MCP server."
+    },
+    {
+      "slug": "superdesign",
+      "name": "Superdesign",
+      "repo": "https://github.com/superdesigndev/superdesign-skill",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add superdesigndev/superdesign-skill",
+        "claude plugin install superdesign@superdesign"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "design",
+      "runs_code": false,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Finds design references and drafts interface variants on the Superdesign canvas."
+    },
+    {
+      "slug": "superpowers",
+      "name": "Superpowers",
+      "repo": "https://github.com/obra/superpowers",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add obra/superpowers",
+        "claude plugin install superpowers@superpowers-dev"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "workflow",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Skills that make Claude brainstorm, plan, write tests first and debug step by step."
+    },
+    {
+      "slug": "trail-of-bits-skills",
+      "name": "Trail of Bits Skills",
+      "repo": "https://github.com/trailofbits/skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add trailofbits/skills"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp",
+        "workflows"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 48,
+      "license": "CC-BY-SA-4.0",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Security audit plugins: static analysis, variant analysis, fuzzing guides, smart contracts and YARA rules."
+    },
+    {
+      "slug": "vercel",
+      "name": "Vercel",
+      "repo": "https://github.com/vercel/vercel-plugin",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add vercel/vercel-plugin",
+        "claude plugin install vercel-plugin@vercel"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": true,
+      "plugins": null,
+      "license": "NOASSERTION",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Vercel's skills, agents and commands for building and deploying web apps."
+    },
+    {
+      "slug": "vibewise",
+      "name": "VibeWise",
+      "repo": "https://github.com/nykooi1/vibe-wise",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add nykooi1/vibe-wise",
+        "claude plugin install vibe-wise@vibe-wise"
+      ],
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "category": "learning",
+      "runs_code": true,
+      "plugins": null,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Asks for your approach first, lets you decide the design, then writes the code and explains it."
+    },
+    {
+      "slug": "wshobson-agents",
+      "name": "wshobson Agents",
+      "repo": "https://github.com/wshobson/agents",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add wshobson/agents"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks"
+      ],
+      "category": "marketplaces",
+      "runs_code": true,
+      "plugins": 93,
+      "license": "MIT",
+      "maintainer": false,
+      "health": "ok",
+      "blurb": "Small plugins by task, from unit tests and refactoring to Kubernetes, incident response and API security."
+    }
+  ]
+}
