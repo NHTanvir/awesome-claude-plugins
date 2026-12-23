@@ -1,0 +1,10 @@
+name = "Chrome DevTools"
+repo = "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp",
+  "claude plugin install chrome-devtools-mcp@chrome-devtools-plugins",
+]
+components = ["skills", "mcp"]
+category = "design"
+blurb = "Lets Claude control a live Chrome browser, read the console and network, and record performance traces."

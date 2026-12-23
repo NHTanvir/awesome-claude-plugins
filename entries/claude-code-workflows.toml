@@ -1,0 +1,9 @@
+name = "Claude Code Workflows"
+repo = "https://github.com/shinpr/claude-code-workflows"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add shinpr/claude-code-workflows",
+]
+components = ["skills", "agents"]
+category = "marketplaces"
+blurb = "Staged workflows that agree on the outcome, design, build and verify, for backend, frontend or full-stack work."

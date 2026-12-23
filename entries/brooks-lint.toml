@@ -1,0 +1,10 @@
+name = "Brooks Lint"
+repo = "https://github.com/hyhmrright/brooks-lint"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add hyhmrright/brooks-lint",
+  "claude plugin install brooks-lint@brooks-lint-marketplace",
+]
+components = ["skills", "commands", "hooks", "bin"]
+category = "quality"
+blurb = "Reviews pull requests, architecture, technical debt and tests, citing classic engineering books for each finding."

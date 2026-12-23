@@ -1,0 +1,10 @@
+name = "Claude Council"
+repo = "https://github.com/hex/claude-council"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add hex/claude-marketplace",
+  "claude plugin install claude-council@hex-plugins",
+]
+components = ["skills", "commands", "agents", "hooks", "mods"]
+category = "models"
+blurb = "Asks several coding agents the same question in parallel and shows the answers side by side."

@@ -1,0 +1,9 @@
+name = "Azure Skills"
+repo = "https://github.com/microsoft/azure-skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add microsoft/azure-skills",
+]
+components = ["skills", "hooks", "mcp", "mcp-hosted"]
+category = "marketplaces"
+blurb = "Microsoft's plugins for deploying to Azure, checking cost, running AKS and reading Azure Monitor data."

@@ -1,0 +1,9 @@
+name = "Claude for Legal"
+repo = "https://github.com/anthropics/claude-for-legal"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add anthropics/claude-for-legal",
+]
+components = ["skills", "agents", "mcp-hosted"]
+category = "marketplaces"
+blurb = "Skills and agents for commercial, privacy, employment, litigation, IP and other legal work."

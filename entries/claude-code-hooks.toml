@@ -1,0 +1,9 @@
+name = "Claude Code Hooks"
+repo = "https://github.com/karanb192/claude-code-hooks"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add karanb192/claude-code-hooks",
+]
+components = ["skills", "hooks"]
+category = "marketplaces"
+blurb = "Single-purpose hooks that guard secrets, tests and Git history, or report cost and wasted context."

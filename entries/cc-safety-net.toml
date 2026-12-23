@@ -1,0 +1,10 @@
+name = "CC Safety Net"
+repo = "https://github.com/kenryu42/cc-safety-net"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add kenryu42/cc-marketplace",
+  "claude plugin install cc-safety-net@cc-marketplace",
+]
+components = ["skills", "hooks"]
+category = "security"
+blurb = "Blocks destructive Git and file commands and reads of secrets before the tool call runs."
