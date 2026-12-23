@@ -1,0 +1,10 @@
+name = "Sentry"
+repo = "https://github.com/getsentry/plugin-claude"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add getsentry/plugin-claude",
+  "claude plugin install sentry@sentry-plugin-marketplace",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Sets up the Sentry SDK, investigates production errors and reviews code with Sentry data."

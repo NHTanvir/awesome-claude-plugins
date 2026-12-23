@@ -1,0 +1,10 @@
+name = "Resend"
+repo = "https://github.com/resend/resend-skills"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add resend/resend-skills",
+  "claude plugin install resend@resend-skills",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Sends and receives email through Resend and builds templates with React Email."

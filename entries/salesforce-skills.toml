@@ -1,0 +1,9 @@
+name = "Salesforce Skills"
+repo = "https://github.com/forcedotcom/sf-skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add forcedotcom/sf-skills",
+]
+components = ["skills", "commands", "agents", "hooks", "mcp", "bin"]
+category = "marketplaces"
+blurb = "Salesforce's plugins for Apex, Flow, Lightning Web Components, Agentforce, packaging and DevOps."

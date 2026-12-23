@@ -1,0 +1,10 @@
+name = "Recall"
+repo = "https://github.com/raiyanyahya/recall"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add raiyanyahya/recall",
+  "claude plugin install recall@recall",
+]
+components = ["commands", "hooks"]
+category = "memory"
+blurb = "Logs sessions to a local file and summarizes them with a classic text algorithm, without a model or API key."

@@ -1,0 +1,11 @@
+name = "Semgrep"
+repo = "https://github.com/semgrep/guardian"
+kind = "plugin"
+path = "plugin"
+install = [
+  "claude plugin marketplace add semgrep/guardian",
+  "claude plugin install semgrep@semgrep-marketplace",
+]
+components = ["skills", "hooks", "mcp"]
+category = "security"
+blurb = "Scans files Claude writes for vulnerabilities, leaked secrets and malicious packages, and asks for fixes."

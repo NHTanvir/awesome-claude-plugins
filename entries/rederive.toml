@@ -1,0 +1,10 @@
+name = "Rederive"
+repo = "https://github.com/EricJujianZou/rederive"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add EricJujianZou/rederive",
+  "claude plugin install rederive@rederive",
+]
+components = ["skills"]
+category = "learning"
+blurb = "Asks questions until you can explain the design decisions in code an AI wrote."
