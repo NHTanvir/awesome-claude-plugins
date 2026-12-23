@@ -1,0 +1,11 @@
+name = "Stripe"
+repo = "https://github.com/stripe/ai"
+kind = "plugin"
+path = "providers/claude/plugin"
+install = [
+  "claude plugin marketplace add stripe/ai",
+  "claude plugin install stripe@stripe-marketplace",
+]
+components = ["skills", "commands", "hooks", "mcp-hosted"]
+category = "services"
+blurb = "Stripe's integration advice, error help and hosted MCP server."

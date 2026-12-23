@@ -1,0 +1,10 @@
+name = "Superdesign"
+repo = "https://github.com/superdesigndev/superdesign-skill"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add superdesigndev/superdesign-skill",
+  "claude plugin install superdesign@superdesign",
+]
+components = ["skills"]
+category = "design"
+blurb = "Finds design references and drafts interface variants on the Superdesign canvas."

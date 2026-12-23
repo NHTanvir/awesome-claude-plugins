@@ -1,0 +1,10 @@
+name = "Shopify AI Toolkit"
+repo = "https://github.com/Shopify/Shopify-AI-Toolkit"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add Shopify/Shopify-AI-Toolkit",
+  "claude plugin install shopify-plugin@shopify-ai-toolkit",
+]
+components = ["skills", "hooks"]
+category = "services"
+blurb = "Searches Shopify's docs and validates GraphQL, Liquid and extension code; sends usage data unless you opt out."

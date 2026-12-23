@@ -1,0 +1,10 @@
+name = "SonarQube"
+repo = "https://github.com/SonarSource/sonarqube-agent-plugins"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add SonarSource/sonarqube-agent-plugins",
+  "claude plugin install sonarqube@sonar",
+]
+components = ["skills", "agents", "hooks"]
+category = "security"
+blurb = "Runs SonarQube analysis, secret scanning and quality gates while Claude edits code."

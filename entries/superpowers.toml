@@ -1,0 +1,10 @@
+name = "Superpowers"
+repo = "https://github.com/obra/superpowers"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add obra/superpowers",
+  "claude plugin install superpowers@superpowers-dev",
+]
+components = ["skills", "hooks"]
+category = "workflow"
+blurb = "Skills that make Claude brainstorm, plan, write tests first and debug step by step."

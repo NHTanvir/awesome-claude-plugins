@@ -1,0 +1,9 @@
+name = "Trail of Bits Skills"
+repo = "https://github.com/trailofbits/skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add trailofbits/skills",
+]
+components = ["skills", "commands", "agents", "hooks", "mcp", "workflows"]
+category = "marketplaces"
+blurb = "Security audit plugins: static analysis, variant analysis, fuzzing guides, smart contracts and YARA rules."
