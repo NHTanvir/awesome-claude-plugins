@@ -1,0 +1,65 @@
+# Category ids in README order. kind = "marketplace" entries use "marketplaces", plugins the others.
+[[category]]
+id = "marketplaces"
+title = "Marketplaces"
+intro = "Repositories that list several plugins. Add one once, then install its plugins by name. A plugin a marketplace keeps in another repository is counted, not inspected."
+
+[[category]]
+id = "workflow"
+title = "Planning and Workflow"
+intro = "Plan, design and build in steps instead of one long prompt."
+
+[[category]]
+id = "quality"
+title = "Code Review and Testing"
+intro = "Review changes, measure speed and test model output."
+
+[[category]]
+id = "security"
+title = "Security"
+intro = "Block dangerous commands and find vulnerabilities and secrets in new code."
+
+[[category]]
+id = "memory"
+title = "Memory and Context"
+intro = "Keep facts between sessions and keep long tool output out of the context window."
+
+[[category]]
+id = "navigation"
+title = "Code Search and Maps"
+intro = "Find code and see how a codebase fits together."
+
+[[category]]
+id = "models"
+title = "Other Agents and Models"
+intro = "Hand a task to another vendor's coding agent from Claude Code."
+
+[[category]]
+id = "services"
+title = "Databases, Cloud and Services"
+intro = "Plugins made by a vendor or project for its own product. Most connect Claude to that vendor's hosted MCP server."
+
+[[category]]
+id = "design"
+title = "Web and Interface Design"
+intro = "Build, inspect and restyle web pages and icons."
+
+[[category]]
+id = "media"
+title = "Video"
+intro = "Make videos from code, or let Claude look at one."
+
+[[category]]
+id = "writing"
+title = "Research, Marketing and Output Style"
+intro = "Search the web, write copy, and change how Claude phrases its answers."
+
+[[category]]
+id = "learning"
+title = "Learning"
+intro = "Understand the code that Claude writes for you."
+
+[[category]]
+id = "interface"
+title = "Interface"
+intro = "Panels and other changes to the Claude Code screen."

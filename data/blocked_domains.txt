@@ -1,0 +1,21 @@
+# Link shorteners and redirect or directory domains. Entries must link to the GitHub repository.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+linktr.ee
+producthunt.com
+futurepedia.io
+theresanaiforthat.com
+toolify.ai
+aitools.fyi
+topai.tools
+claudemarketplaces.com
+claudepluginhub.com

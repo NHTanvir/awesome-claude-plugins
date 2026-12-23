@@ -1,0 +1,680 @@
+{
+  "checked": "2026-12-23",
+  "entries": {
+    "adobe-skills": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T06:34:20Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "plugins": 19,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "agent-toolkit-for-aws": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T06:41:18Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "plugins": 7,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "agy-staff": {
+      "license": "MIT",
+      "pushed_at": "2026-12-19T20:20:16Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "antigravity-for-claude-code": {
+      "license": "MIT",
+      "pushed_at": "2026-12-21T00:12:03Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "bin"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "astronomer-data": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T19:27:56Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "atlas": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T03:41:52Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "atlassian": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T23:29:27Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "azure-skills": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T17:36:47Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "plugins": 10,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "brooks-lint": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T01:03:04Z",
+      "components": [
+        "skills",
+        "commands",
+        "hooks",
+        "bin"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "cc-safety-net": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T07:24:10Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "chrome-devtools": {
+      "license": "BSD-3-Clause",
+      "pushed_at": "2026-12-23T07:20:29Z",
+      "components": [
+        "skills",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "claude-code-hooks": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T03:29:38Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "plugins": 22,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "claude-code-workflows": {
+      "license": "MIT",
+      "pushed_at": "2026-12-17T05:51:33Z",
+      "components": [
+        "skills",
+        "agents"
+      ],
+      "runs_code": false,
+      "plugins": 4,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "claude-council": {
+      "license": "MIT",
+      "pushed_at": "2026-12-10T15:59:20Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mods"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "claude-for-legal": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-16T17:05:42Z",
+      "components": [
+        "skills",
+        "agents",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "plugins": 13,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "claude-mem": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T08:03:34Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mods",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "claude-plugins-official": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T21:20:22Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mods",
+        "mcp",
+        "lsp",
+        "mcp-hosted",
+        "workflows"
+      ],
+      "runs_code": true,
+      "plugins": 316,
+      "remote_plugins": 261,
+      "state": "ok"
+    },
+    "claude-video-vision": {
+      "license": "MIT",
+      "pushed_at": "2026-10-14T21:23:24Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "clickhouse-agent-skills": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T19:29:33Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "plugins": 9,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "cloudflare": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T18:34:58Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "cocoindex-code": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T05:24:50Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "codspeed": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T22:40:30Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "context-mode": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-23T03:26:11Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "deepeval": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T08:12:12Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "duckdb-skills": {
+      "license": "MIT",
+      "pushed_at": "2026-11-17T10:58:37Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "elephant-goldfish-model": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T21:46:05Z",
+      "components": [
+        "skills",
+        "agents"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "exa": {
+      "license": "MIT",
+      "pushed_at": "2026-12-19T03:34:34Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "firecrawl": {
+      "license": "MIT",
+      "pushed_at": "2026-12-18T21:00:56Z",
+      "components": [
+        "skills",
+        "commands",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "floorplan": {
+      "license": "MIT",
+      "pushed_at": "2026-11-16T16:57:59Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "fluent-korean": {
+      "license": "MIT",
+      "pushed_at": "2026-08-23T01:09:21Z",
+      "components": [
+        "output-styles"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "greptile": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T02:45:55Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "hippo-memory": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T08:11:02Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "hyperframes": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T07:37:44Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "i-have-adhd": {
+      "license": "MIT",
+      "pushed_at": "2026-12-10T06:09:59Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "icon-design": {
+      "license": "MIT",
+      "pushed_at": "2026-12-09T23:07:57Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "knowledge-work-plugins": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T19:16:27Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "plugins": 123,
+      "remote_plugins": 101,
+      "state": "ok"
+    },
+    "last-30-days": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T06:28:18Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "lot-map": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T06:57:37Z",
+      "components": [
+        "mods"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "marketing-skills": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T00:21:22Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "matt-pocock-skills": {
+      "license": "MIT",
+      "pushed_at": "2026-12-21T11:32:25Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "microsoft-learn": {
+      "license": "CC-BY-4.0",
+      "pushed_at": "2026-12-23T03:03:55Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "modern-web-guidance": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T14:55:30Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "modularity": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-08-31T14:44:51Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "notion": {
+      "license": "MIT",
+      "pushed_at": "2026-12-17T19:06:31Z",
+      "components": [
+        "skills",
+        "commands",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "nvidia-skills": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T23:10:00Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "plugins": 5,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "posit-skills": {
+      "license": "MIT",
+      "pushed_at": "2026-12-17T22:22:02Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "plugins": 8,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "recall": {
+      "license": "MIT",
+      "pushed_at": "2026-09-07T16:59:14Z",
+      "components": [
+        "commands",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "rederive": {
+      "license": "MIT",
+      "pushed_at": "2026-11-19T16:36:37Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "resend": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T17:58:16Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "salesforce-skills": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T01:59:40Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp",
+        "bin"
+      ],
+      "runs_code": true,
+      "plugins": 23,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "semgrep": {
+      "license": "other",
+      "pushed_at": "2026-12-22T00:22:29Z",
+      "components": [
+        "skills",
+        "hooks",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "sentry": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T15:30:05Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "shopify-ai-toolkit": {
+      "license": "MIT",
+      "pushed_at": "2026-12-17T16:37:31Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "sonarqube": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-22T16:15:28Z",
+      "components": [
+        "skills",
+        "agents",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "stripe": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T02:16:08Z",
+      "components": [
+        "skills",
+        "commands",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "superdesign": {
+      "license": "MIT",
+      "pushed_at": "2026-08-21T05:23:23Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "superpowers": {
+      "license": "MIT",
+      "pushed_at": "2026-12-18T17:52:18Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "trail-of-bits-skills": {
+      "license": "CC-BY-SA-4.0",
+      "pushed_at": "2026-12-17T16:36:14Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp",
+        "workflows"
+      ],
+      "runs_code": true,
+      "plugins": 48,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
+    "vercel": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-22T12:05:44Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "vibewise": {
+      "license": "MIT",
+      "pushed_at": "2026-10-09T09:37:21Z",
+      "components": [
+        "skills",
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "wshobson-agents": {
+      "license": "MIT",
+      "pushed_at": "2026-12-22T22:28:21Z",
+      "components": [
+        "skills",
+        "commands",
+        "agents",
+        "hooks"
+      ],
+      "runs_code": true,
+      "plugins": 93,
+      "remote_plugins": 2,
+      "state": "ok"
+    }
+  }
+}
