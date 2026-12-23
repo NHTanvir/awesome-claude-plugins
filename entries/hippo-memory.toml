@@ -1,0 +1,11 @@
+name = "Hippo Memory"
+repo = "https://github.com/kitfunso/hippo-memory"
+kind = "plugin"
+path = "extensions/claude-code-plugin"
+install = [
+  "claude plugin marketplace add kitfunso/hippo-memory",
+  "claude plugin install hippo-memory@hippo-memory",
+]
+components = ["skills", "hooks", "mcp"]
+category = "memory"
+blurb = "Saves corrections in a store inside your repository that Claude Code and other coding agents share."

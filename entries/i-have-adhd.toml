@@ -1,0 +1,10 @@
+name = "I Have ADHD"
+repo = "https://github.com/ayghri/i-have-adhd"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add ayghri/i-have-adhd",
+  "claude plugin install i-have-adhd@i-have-adhd",
+]
+components = ["skills", "hooks"]
+category = "writing"
+blurb = "Puts the action first, numbers the steps and drops closing phrases in Claude's answers."
