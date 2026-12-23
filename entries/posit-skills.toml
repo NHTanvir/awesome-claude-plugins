@@ -1,0 +1,9 @@
+name = "Posit Skills"
+repo = "https://github.com/posit-dev/skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add posit-dev/skills",
+]
+components = ["skills"]
+category = "marketplaces"
+blurb = "Posit's plugins for R packages, Shiny, Quarto, Connect and open-source maintenance."

@@ -1,0 +1,9 @@
+name = "NVIDIA Skills"
+repo = "https://github.com/NVIDIA/skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add NVIDIA/skills",
+]
+components = ["skills", "hooks"]
+category = "marketplaces"
+blurb = "NVIDIA's plugins for BioNeMo, DOCA, NVFLARE and the TAO Toolkit, plus a general skill set."
