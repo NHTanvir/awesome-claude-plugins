@@ -1,0 +1,10 @@
+name = "Floorplan"
+repo = "https://github.com/haydenschmitty/floorplan"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add haydenschmitty/floorplan",
+  "claude plugin install floorplan@floorplan",
+]
+components = ["skills"]
+category = "navigation"
+blurb = "Draws an interactive map of a codebase with a plain-English name for every part, file and request."

@@ -1,0 +1,10 @@
+name = "Firecrawl"
+repo = "https://github.com/firecrawl/firecrawl-claude-plugin"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add firecrawl/firecrawl-claude-plugin",
+  "claude plugin install firecrawl@firecrawl",
+]
+components = ["skills", "commands", "mcp-hosted"]
+category = "writing"
+blurb = "Searches the web, developer docs, government sources and papers through Firecrawl's hosted tools."

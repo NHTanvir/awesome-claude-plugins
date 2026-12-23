@@ -1,0 +1,11 @@
+name = "Exa"
+repo = "https://github.com/exa-labs/exa-mcp-server"
+kind = "plugin"
+path = "plugins/exa"
+install = [
+  "claude plugin marketplace add exa-labs/exa-mcp-server",
+  "claude plugin install exa@exa",
+]
+components = ["skills", "mcp-hosted"]
+category = "writing"
+blurb = "Web search, page content and multi-step research through Exa's MCP server."
