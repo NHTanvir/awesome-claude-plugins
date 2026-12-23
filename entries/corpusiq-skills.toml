@@ -1,0 +1,9 @@
+name = "CorpusIQ Skills"
+repo = "https://github.com/CorpusIQ/corpusiq-claude-skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add CorpusIQ/corpusiq-claude-skills",
+]
+components = ["skills"]
+category = "marketplaces"
+blurb = "Five skills that pull business numbers from the user's connected sources and cite them."
