@@ -1,0 +1,10 @@
+name = "Marketing Skills"
+repo = "https://github.com/coreyhaines31/marketingskills"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add coreyhaines31/marketingskills",
+  "claude plugin install marketing-skills@marketingskills",
+]
+components = ["skills"]
+category = "writing"
+blurb = "Skills for landing pages, copywriting, SEO, email, pricing and analytics."

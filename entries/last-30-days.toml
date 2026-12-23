@@ -1,0 +1,10 @@
+name = "Last 30 Days"
+repo = "https://github.com/mvanhorn/last30days-skill"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add mvanhorn/last30days-skill",
+  "claude plugin install last30days@last30days-skill",
+]
+components = ["skills", "hooks"]
+category = "writing"
+blurb = "Researches what people said about a topic in the last month on Reddit, X, YouTube, Hacker News and more."

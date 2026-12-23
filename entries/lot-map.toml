@@ -1,0 +1,10 @@
+name = "Lot Map"
+repo = "https://github.com/alexeyw/lot-map"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add alexeyw/lot-map",
+  "claude plugin install lot-map@lot-map",
+]
+components = ["mods"]
+category = "interface"
+blurb = "Draws a live map beside the chat with each tool call, hook and skill as it runs."
