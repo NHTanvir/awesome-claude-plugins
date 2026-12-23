@@ -1,0 +1,10 @@
+name = "Antigravity for Claude Code"
+repo = "https://github.com/yuting0624/antigravity-for-claude-code"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add yuting0624/antigravity-for-claude-code",
+  "claude plugin install antigravity@antigravity-for-claude-code",
+]
+components = ["skills", "commands", "agents", "hooks", "bin"]
+category = "models"
+blurb = "Keeps design and checks with Claude and sends bulk work such as tests and migrations to Gemini."

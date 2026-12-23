@@ -1,0 +1,10 @@
+name = "Agy Staff"
+repo = "https://github.com/keli-wen/agy-staff"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add keli-wen/agy-staff",
+  "claude plugin install agy@agy-staff",
+]
+components = ["skills"]
+category = "models"
+blurb = "Runs Google's Antigravity CLI as a researcher, reviewer or implementer for Claude Code."

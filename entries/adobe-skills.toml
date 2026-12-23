@@ -1,0 +1,9 @@
+name = "Adobe Skills"
+repo = "https://github.com/adobe/skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add adobe/skills",
+]
+components = ["skills", "hooks", "mcp-hosted"]
+category = "marketplaces"
+blurb = "Adobe's plugins for Experience Manager, Edge Delivery Services, Commerce, Analytics and Workfront."

@@ -1,0 +1,10 @@
+name = "Astronomer Data"
+repo = "https://github.com/astronomer/agents"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add astronomer/agents",
+  "claude plugin install astronomer-data@astronomer",
+]
+components = ["skills", "hooks", "mcp-hosted"]
+category = "services"
+blurb = "Writes and debugs Airflow pipelines and explores data warehouses."

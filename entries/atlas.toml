@@ -1,0 +1,10 @@
+name = "Atlas"
+repo = "https://github.com/papapitufo/atlas"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add papapitufo/atlas",
+  "claude plugin install atlas@atlas",
+]
+components = ["skills", "hooks"]
+category = "navigation"
+blurb = "Shows a codebase as nested boxes that open in place, with real imports and Git changes added."

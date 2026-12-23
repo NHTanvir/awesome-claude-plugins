@@ -1,0 +1,10 @@
+name = "Atlassian"
+repo = "https://github.com/atlassian/atlassian-mcp-server"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add atlassian/atlassian-mcp-server",
+  "claude plugin install atlassian@atlassian",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Searches and edits Jira and Confluence through Atlassian's hosted MCP server."

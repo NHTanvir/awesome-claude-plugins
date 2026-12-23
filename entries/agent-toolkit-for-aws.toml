@@ -1,0 +1,9 @@
+name = "Agent Toolkit for AWS"
+repo = "https://github.com/aws/agent-toolkit-for-aws"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add aws/agent-toolkit-for-aws",
+]
+components = ["skills", "commands", "agents", "hooks", "mcp", "mcp-hosted"]
+category = "marketplaces"
+blurb = "AWS's plugins for building, deploying and running applications, data pipelines and agents on its cloud."
