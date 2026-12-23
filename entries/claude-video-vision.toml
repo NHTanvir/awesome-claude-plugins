@@ -1,0 +1,10 @@
+name = "Claude Video Vision"
+repo = "https://github.com/jordanrendric/claude-video-vision"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add jordanrendric/claude-video-vision",
+  "claude plugin install claude-video-vision@claude-video-vision",
+]
+components = ["skills", "commands", "agents", "mcp"]
+category = "media"
+blurb = "Extracts frames and a timed transcript so Claude can answer questions about a video."

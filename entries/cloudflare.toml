@@ -1,0 +1,10 @@
+name = "Cloudflare"
+repo = "https://github.com/cloudflare/skills"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add cloudflare/skills",
+  "claude plugin install cloudflare@cloudflare",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Cloudflare's advice for Workers, the Agents SDK and storage, with its MCP server."

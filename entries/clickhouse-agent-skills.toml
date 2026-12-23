@@ -1,0 +1,9 @@
+name = "ClickHouse Agent Skills"
+repo = "https://github.com/ClickHouse/agent-skills"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add ClickHouse/agent-skills",
+]
+components = ["skills"]
+category = "marketplaces"
+blurb = "ClickHouse's advice on schemas, architecture, the Node.js client, chdb and running clusters."

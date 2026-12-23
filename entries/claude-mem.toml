@@ -1,0 +1,11 @@
+name = "Claude-Mem"
+repo = "https://github.com/thedotmack/claude-mem"
+kind = "plugin"
+path = "plugin"
+install = [
+  "claude plugin marketplace add thedotmack/claude-mem",
+  "claude plugin install claude-mem@thedotmack",
+]
+components = ["skills", "hooks", "mods", "mcp"]
+category = "memory"
+blurb = "Records what happens in each session, compresses it and brings the relevant parts back later."

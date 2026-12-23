@@ -1,0 +1,9 @@
+name = "Claude Plugins Official"
+repo = "https://github.com/anthropics/claude-plugins-official"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add anthropics/claude-plugins-official",
+]
+components = ["skills", "commands", "agents", "hooks", "mods", "mcp", "lsp", "mcp-hosted", "workflows"]
+category = "marketplaces"
+blurb = "Anthropic's directory: its own helpers, language server plugins and vendor plugins from Stripe to Sentry."
