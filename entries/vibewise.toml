@@ -1,0 +1,10 @@
+name = "VibeWise"
+repo = "https://github.com/nykooi1/vibe-wise"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add nykooi1/vibe-wise",
+  "claude plugin install vibe-wise@vibe-wise",
+]
+components = ["skills", "hooks"]
+category = "learning"
+blurb = "Asks for your approach first, lets you decide the design, then writes the code and explains it."

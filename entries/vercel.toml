@@ -1,0 +1,10 @@
+name = "Vercel"
+repo = "https://github.com/vercel/vercel-plugin"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add vercel/vercel-plugin",
+  "claude plugin install vercel-plugin@vercel",
+]
+components = ["skills", "commands", "agents", "hooks", "mcp-hosted"]
+category = "services"
+blurb = "Vercel's skills, agents and commands for building and deploying web apps."

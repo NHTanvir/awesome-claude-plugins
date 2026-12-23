@@ -1,0 +1,9 @@
+name = "wshobson Agents"
+repo = "https://github.com/wshobson/agents"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add wshobson/agents",
+]
+components = ["skills", "commands", "agents", "hooks"]
+category = "marketplaces"
+blurb = "Small plugins by task, from unit tests and refactoring to Kubernetes, incident response and API security."
