@@ -1,0 +1,10 @@
+name = "Modern Web Guidance"
+repo = "https://github.com/GoogleChrome/modern-web-guidance"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add GoogleChrome/modern-web-guidance",
+  "claude plugin install modern-web-guidance@googlechrome",
+]
+components = ["skills"]
+category = "design"
+blurb = "Browser vendors' advice on current web platform features and their browser support."

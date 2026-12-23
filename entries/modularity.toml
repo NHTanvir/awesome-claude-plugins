@@ -1,0 +1,10 @@
+name = "Modularity"
+repo = "https://github.com/vladikk/modularity"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add vladikk/modularity",
+  "claude plugin install modularity@vladikk-modularity",
+]
+components = ["skills"]
+category = "workflow"
+blurb = "Designs and reviews module boundaries with the Balanced Coupling model."

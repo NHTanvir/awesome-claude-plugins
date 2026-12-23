@@ -1,0 +1,10 @@
+name = "Notion"
+repo = "https://github.com/makenotion/claude-code-notion-plugin"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add makenotion/claude-code-notion-plugin",
+  "claude plugin install notion-workspace-plugin@notion-plugin-marketplace",
+]
+components = ["skills", "commands", "mcp-hosted"]
+category = "services"
+blurb = "Notion's skills, slash commands and MCP server for searching and editing a workspace."
