@@ -1,0 +1,10 @@
+name = "Icon Design"
+repo = "https://github.com/Jaksenc/icon-design"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add Jaksenc/icon-design",
+  "claude plugin install icon-design@icon-design",
+]
+components = ["skills"]
+category = "design"
+blurb = "Matches the icon set an app already uses, fixes off-center SVGs and draws new sets."

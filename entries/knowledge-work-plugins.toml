@@ -1,0 +1,9 @@
+name = "Knowledge Work Plugins"
+repo = "https://github.com/anthropics/knowledge-work-plugins"
+kind = "marketplace"
+install = [
+  "claude plugin marketplace add anthropics/knowledge-work-plugins",
+]
+components = ["skills", "commands", "agents", "mcp", "mcp-hosted"]
+category = "marketplaces"
+blurb = "Anthropic's plugins for jobs such as sales, finance, legal, design and support, made for Cowork and usable in Claude Code."
