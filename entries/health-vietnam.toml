@@ -1,0 +1,10 @@
+name = "Health Vietnam"
+repo = "https://github.com/healthvietnam/healthvietnam.com"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add healthvietnam/healthvietnam.com",
+  "claude plugin install health-vietnam@healthvietnam-skills",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Five medical, lab, and nutrition skills plus a read-only remote MCP server for 60 clinical calculators and 52 health quizzes."
