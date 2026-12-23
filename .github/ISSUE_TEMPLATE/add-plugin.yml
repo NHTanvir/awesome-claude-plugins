@@ -1,0 +1,72 @@
+name: Add a plugin
+description: Suggest a Claude Code plugin or marketplace (if you cannot open a PR)
+title: "Add: "
+labels: [add-plugin]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [plugin, marketplace]
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Plugin folder inside the repository (empty for the root)
+  - type: textarea
+    id: install
+    attributes:
+      label: Install commands
+      description: The marketplace command and, for a plugin, the install command.
+      placeholder: |
+        claude plugin marketplace add owner/name
+        claude plugin install plugin@marketplace
+      render: sh
+    validations:
+      required: true
+  - type: checkboxes
+    id: components
+    attributes:
+      label: Components
+      options:
+        - label: skills
+        - label: commands
+        - label: agents
+        - label: hooks
+        - label: mods
+        - label: mcp (a server process on the user's machine)
+        - label: mcp-hosted (a server behind a URL)
+        - label: lsp
+        - label: monitors
+        - label: bin
+        - label: output-styles
+        - label: themes
+        - label: workflows
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: The repository has a license and is not archived.
+          required: true
+        - label: I maintain this plugin.
