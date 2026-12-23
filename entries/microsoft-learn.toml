@@ -1,0 +1,10 @@
+name = "Microsoft Learn"
+repo = "https://github.com/MicrosoftDocs/mcp"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add MicrosoftDocs/mcp",
+  "claude plugin install microsoft-docs@microsoft-docs-marketplace",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Searches Microsoft's documentation and code samples for Azure, .NET and Windows without a login."

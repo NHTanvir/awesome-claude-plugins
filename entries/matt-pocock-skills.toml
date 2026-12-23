@@ -1,0 +1,10 @@
+name = "Matt Pocock Skills"
+repo = "https://github.com/mattpocock/skills"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add mattpocock/skills",
+  "claude plugin install mattpocock-skills@mattpocock",
+]
+components = ["skills"]
+category = "workflow"
+blurb = "Small, separate skills for specs, tickets, test-driven work, code review and domain modelling."
