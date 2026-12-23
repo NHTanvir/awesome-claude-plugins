@@ -1,0 +1,10 @@
+name = "DeepEval"
+repo = "https://github.com/confident-ai/deepeval"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add confident-ai/deepeval",
+  "claude plugin install deepeval@deepeval-plugins",
+]
+components = ["skills"]
+category = "quality"
+blurb = "Adds DeepEval test cases, datasets and tracing to an app that calls a language model."

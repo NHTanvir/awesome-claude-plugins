@@ -1,0 +1,10 @@
+name = "DuckDB Skills"
+repo = "https://github.com/duckdb/duckdb-skills"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add duckdb/duckdb-skills",
+  "claude plugin install duckdb-skills@duckdb-skills",
+]
+components = ["skills"]
+category = "services"
+blurb = "Reads data files with DuckDB, queries attached databases and searches the DuckDB docs."

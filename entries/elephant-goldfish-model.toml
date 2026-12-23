@@ -1,0 +1,10 @@
+name = "Elephant Goldfish Model"
+repo = "https://github.com/google/elephant-goldfish-model"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add google/elephant-goldfish-model",
+  "claude plugin install egm@egm",
+]
+components = ["skills", "agents"]
+category = "workflow"
+blurb = "Drafts a design document with full project context, then has reviewers without that context look for gaps."
