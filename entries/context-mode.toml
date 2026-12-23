@@ -1,0 +1,11 @@
+name = "Context Mode"
+repo = "https://github.com/mksglu/context-mode"
+kind = "plugin"
+path = "plugins/claude-code"
+install = [
+  "claude plugin marketplace add mksglu/context-mode",
+  "claude plugin install context-mode@context-mode",
+]
+components = ["skills", "hooks", "mcp"]
+category = "memory"
+blurb = "Runs tools in a sandbox and stores long output in a local index instead of the context window."

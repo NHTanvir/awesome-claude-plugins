@@ -1,0 +1,10 @@
+name = "CodSpeed"
+repo = "https://github.com/CodSpeedHQ/codspeed"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add CodSpeedHQ/codspeed",
+  "claude plugin install codspeed@codspeed-plugin-marketplace",
+]
+components = ["skills", "mcp-hosted"]
+category = "quality"
+blurb = "Benchmarks code with CodSpeed, reads the profile and helps remove slow paths."

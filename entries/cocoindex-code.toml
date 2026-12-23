@@ -1,0 +1,10 @@
+name = "CocoIndex Code"
+repo = "https://github.com/cocoindex-io/cocoindex-code"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add cocoindex-io/cocoindex-code",
+  "claude plugin install cocoindex-code@cocoindex-code",
+]
+components = ["skills", "hooks", "mcp"]
+category = "navigation"
+blurb = "Semantic code search over syntax trees, with a local index."
