@@ -1,0 +1,11 @@
+name = "Greptile"
+repo = "https://github.com/greptileai/skills"
+kind = "plugin"
+path = "plugins/greptile"
+install = [
+  "claude plugin marketplace add greptileai/skills",
+  "claude plugin install greptile@greptile-plugin",
+]
+components = ["skills", "mcp-hosted"]
+category = "quality"
+blurb = "Fetches Greptile's pull request review comments, fixes them and asks for another review."

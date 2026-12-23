@@ -1,0 +1,11 @@
+name = "Fluent Korean"
+repo = "https://github.com/snflkd/fluent-korean"
+kind = "plugin"
+path = "plugins/fluent-korean"
+install = [
+  "claude plugin marketplace add snflkd/fluent-korean",
+  "claude plugin install fluent-korean@fluent-korean",
+]
+components = ["output-styles"]
+category = "writing"
+blurb = "Output style for clear Korean answers, with or without the coding instructions."
