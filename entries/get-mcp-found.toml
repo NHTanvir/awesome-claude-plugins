@@ -1,0 +1,12 @@
+name = "Get MCP Found"
+repo = "https://github.com/ChrisWu132/get-mcp-found"
+kind = "plugin"
+path = "plugins/get-mcp-found"
+install = [
+  "claude plugin marketplace add ChrisWu132/get-mcp-found",
+  "claude plugin install get-mcp-found@anvol-get-mcp-found",
+]
+components = ["skills"]
+category = "quality"
+blurb = "Tests whether AI agents find, pick and call your MCP server, then helps fix its name, tool descriptions and listings."
+maintainer = false
