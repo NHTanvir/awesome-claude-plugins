@@ -28,6 +28,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 | [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | marketplace |  |  | yes |  |  |  |
 | [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | plugin | yes |  |  |  |  |  |
 | [Lot Map](https://github.com/alexeyw/lot-map) | plugin |  | yes |  |  |  |  |
+| [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin/tree/HEAD/plugins/martllm) | plugin |  |  | yes |  |  |  |
 | [NVIDIA Skills](https://github.com/NVIDIA/skills) | marketplace | yes |  |  |  |  |  |
 | [Recall](https://github.com/raiyanyahya/recall) | plugin | yes |  |  |  |  |  |
 | [Salesforce Skills](https://github.com/forcedotcom/sf-skills) | marketplace | yes |  | yes |  |  | yes |

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 64,
+  "count": 65,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -938,6 +938,30 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Skills for landing pages, copywriting, SEO, email, pricing and analytics."
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM",
+      "repo": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "path": "plugins/martllm",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add AL-Global-Org/martllm-claude-plugin",
+        "claude plugin install martllm@martllm"
+      ],
+      "components": [
+        "skills",
+        "commands",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "category": "media",
+      "runs_code": true,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Pictures, video ads, voice-overs and music from a product page, with the price of each call shown before it runs."
     },
     {
       "slug": "matt-pocock-skills",

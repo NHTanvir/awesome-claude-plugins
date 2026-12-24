@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**49 plugins and 15 marketplaces**, last checked on 2026-12-23.
+**50 plugins and 15 marketplaces**, last checked on 2026-12-23.
 
 ## Contents
 
@@ -139,6 +139,7 @@ Make videos from code, or let Claude look at one.
 
 - [Claude Video Vision](https://github.com/jordanrendric/claude-video-vision) - Extracts frames and a timed transcript so Claude can answer questions about a video. Install: `claude plugin marketplace add jordanrendric/claude-video-vision`, then `claude plugin install claude-video-vision@claude-video-vision`. MIT, skills + commands + agents + mcp, **runs code**.
 - [HyperFrames](https://github.com/heygen-com/hyperframes/tree/HEAD/skills) - Writes a video as HTML and renders it to MP4 with captions, motion and audio. Install: `claude plugin marketplace add heygen-com/hyperframes`, then `claude plugin install hyperframes@hyperframes`. Apache-2.0, skills, no code.
+- [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin/tree/HEAD/plugins/martllm) - Pictures, video ads, voice-overs and music from a product page, with the price of each call shown before it runs. Install: `claude plugin marketplace add AL-Global-Org/martllm-claude-plugin`, then `claude plugin install martllm@martllm`. skills + commands + mcp + mcp-hosted, **runs code**.
 
 ## Research, Marketing and Output Style
 
