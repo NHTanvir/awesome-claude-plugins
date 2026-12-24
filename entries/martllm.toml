@@ -1,0 +1,12 @@
+name = "MartLLM"
+repo = "https://github.com/AL-Global-Org/martllm-claude-plugin"
+kind = "plugin"
+path = "plugins/martllm"
+install = [
+  "claude plugin marketplace add AL-Global-Org/martllm-claude-plugin",
+  "claude plugin install martllm@martllm",
+]
+components = ["skills", "commands", "mcp", "mcp-hosted"]
+category = "media"
+blurb = "Pictures, video ads, voice-overs and music from a product page, with the price of each call shown before it runs."
+maintainer = false
