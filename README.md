@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**47 plugins and 14 marketplaces**, last checked on 2026-12-23.
+**49 plugins and 15 marketplaces**, last checked on 2026-12-23.
 
 ## Contents
 
@@ -47,6 +47,7 @@ Repositories that list several plugins. Add one once, then install its plugins b
 - [Claude for Legal](https://github.com/anthropics/claude-for-legal) - Skills and agents for commercial, privacy, employment, litigation, IP and other legal work. Install: `claude plugin marketplace add anthropics/claude-for-legal`. Apache-2.0, 13 plugins, skills + agents + mcp-hosted, no code.
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) - Anthropic's directory: its own helpers, language server plugins and vendor plugins from Stripe to Sentry. Install: `claude plugin marketplace add anthropics/claude-plugins-official`. Apache-2.0, 316 plugins, skills + commands + agents + hooks + mods + mcp + lsp + mcp-hosted + workflows, **runs code**.
 - [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills) - ClickHouse's advice on schemas, architecture, the Node.js client, chdb and running clusters. Install: `claude plugin marketplace add ClickHouse/agent-skills`. Apache-2.0, 9 plugins, skills, no code.
+- [CorpusIQ Skills](https://github.com/CorpusIQ/corpusiq-claude-skills) - Five skills that pull business numbers from the user's connected sources and cite them. Install: `claude plugin marketplace add CorpusIQ/corpusiq-claude-skills`. skills, no code.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) - Anthropic's plugins for jobs such as sales, finance, legal, design and support, made for Cowork and usable in Claude Code. Install: `claude plugin marketplace add anthropics/knowledge-work-plugins`. Apache-2.0, 123 plugins, skills + commands + agents + mcp + mcp-hosted, **runs code**.
 - [NVIDIA Skills](https://github.com/NVIDIA/skills) - NVIDIA's plugins for BioNeMo, DOCA, NVFLARE and the TAO Toolkit, plus a general skill set. Install: `claude plugin marketplace add NVIDIA/skills`. Apache-2.0, 5 plugins, skills + hooks, **runs code**.
 - [Posit Skills](https://github.com/posit-dev/skills) - Posit's plugins for R packages, Shiny, Quarto, Connect and open-source maintenance. Install: `claude plugin marketplace add posit-dev/skills`. MIT, 8 plugins, skills, no code.
@@ -77,6 +78,7 @@ Review changes, measure speed and test model output.
 Block dangerous commands and find vulnerabilities and secrets in new code.
 
 - [CC Safety Net](https://github.com/kenryu42/cc-safety-net) - Blocks destructive Git and file commands and reads of secrets before the tool call runs. Install: `claude plugin marketplace add kenryu42/cc-marketplace`, then `claude plugin install cc-safety-net@cc-marketplace`. MIT, skills + hooks, **runs code**.
+- [halthook](https://github.com/DLAte-1201/halthook) - Hooks that deny deletes git cannot undo, reads of .env files and keys, and claims of passing tests when nothing ran. Install: `claude plugin marketplace add DLAte-1201/halthook`, then `claude plugin install halthook@halthook`. hooks, **runs code**.
 - [Semgrep](https://github.com/semgrep/guardian/tree/HEAD/plugin) - Scans files Claude writes for vulnerabilities, leaked secrets and malicious packages, and asks for fixes. Install: `claude plugin marketplace add semgrep/guardian`, then `claude plugin install semgrep@semgrep-marketplace`. custom license, skills + hooks + mcp, **runs code**.
 - [SonarQube](https://github.com/SonarSource/sonarqube-agent-plugins) - Runs SonarQube analysis, secret scanning and quality gates while Claude edits code. Install: `claude plugin marketplace add SonarSource/sonarqube-agent-plugins`, then `claude plugin install sonarqube@sonar`. custom license, skills + agents + hooks, **runs code**.
 
@@ -113,6 +115,7 @@ Plugins made by a vendor or project for its own product. Most connect Claude to 
 - [Atlassian](https://github.com/atlassian/atlassian-mcp-server) - Searches and edits Jira and Confluence through Atlassian's hosted MCP server. Install: `claude plugin marketplace add atlassian/atlassian-mcp-server`, then `claude plugin install atlassian@atlassian`. Apache-2.0, skills + mcp-hosted, no code.
 - [Cloudflare](https://github.com/cloudflare/skills) - Cloudflare's advice for Workers, the Agents SDK and storage, with its MCP server. Install: `claude plugin marketplace add cloudflare/skills`, then `claude plugin install cloudflare@cloudflare`. Apache-2.0, skills + mcp-hosted, no code.
 - [DuckDB Skills](https://github.com/duckdb/duckdb-skills) - Reads data files with DuckDB, queries attached databases and searches the DuckDB docs. Install: `claude plugin marketplace add duckdb/duckdb-skills`, then `claude plugin install duckdb-skills@duckdb-skills`. MIT, skills, no code.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five medical, lab, and nutrition skills plus a read-only remote MCP server for 60 clinical calculators and 52 health quizzes. Install: `claude plugin marketplace add healthvietnam/healthvietnam.com`, then `claude plugin install health-vietnam@healthvietnam-skills`. skills + mcp-hosted, no code.
 - [Microsoft Learn](https://github.com/MicrosoftDocs/mcp) - Searches Microsoft's documentation and code samples for Azure, .NET and Windows without a login. Install: `claude plugin marketplace add MicrosoftDocs/mcp`, then `claude plugin install microsoft-docs@microsoft-docs-marketplace`. CC-BY-4.0, skills + mcp-hosted, no code.
 - [Notion](https://github.com/makenotion/claude-code-notion-plugin) - Notion's skills, slash commands and MCP server for searching and editing a workspace. Install: `claude plugin marketplace add makenotion/claude-code-notion-plugin`, then `claude plugin install notion-workspace-plugin@notion-plugin-marketplace`. MIT, skills + commands + mcp-hosted, no code.
 - [Resend](https://github.com/resend/resend-skills) - Sends and receives email through Resend and builds templates with React Email. Install: `claude plugin marketplace add resend/resend-skills`, then `claude plugin install resend@resend-skills`. MIT, skills + mcp-hosted, no code.

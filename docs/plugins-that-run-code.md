@@ -22,6 +22,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 | [Claude-Mem](https://github.com/thedotmack/claude-mem/tree/HEAD/plugin) | plugin | yes | yes | yes |  |  |  |
 | [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) | plugin | yes |  | yes |  |  |  |
 | [Context Mode](https://github.com/mksglu/context-mode/tree/HEAD/plugins/claude-code) | plugin | yes |  | yes |  |  |  |
+| [halthook](https://github.com/DLAte-1201/halthook) | plugin | yes |  |  |  |  |  |
 | [Hippo Memory](https://github.com/kitfunso/hippo-memory/tree/HEAD/extensions/claude-code-plugin) | plugin | yes |  | yes |  |  |  |
 | [I Have ADHD](https://github.com/ayghri/i-have-adhd) | plugin | yes |  |  |  |  |  |
 | [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | marketplace |  |  | yes |  |  |  |
@@ -49,6 +50,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills): skills
 - [Cloudflare](https://github.com/cloudflare/skills): skills, mcp-hosted
 - [CodSpeed](https://github.com/CodSpeedHQ/codspeed): skills, mcp-hosted
+- [CorpusIQ Skills](https://github.com/CorpusIQ/corpusiq-claude-skills): skills
 - [DeepEval](https://github.com/confident-ai/deepeval): skills
 - [DuckDB Skills](https://github.com/duckdb/duckdb-skills): skills
 - [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model): skills, agents
@@ -57,6 +59,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Floorplan](https://github.com/haydenschmitty/floorplan): skills
 - [Fluent Korean](https://github.com/snflkd/fluent-korean/tree/HEAD/plugins/fluent-korean): output-styles
 - [Greptile](https://github.com/greptileai/skills/tree/HEAD/plugins/greptile): skills, mcp-hosted
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): skills, mcp-hosted
 - [HyperFrames](https://github.com/heygen-com/hyperframes/tree/HEAD/skills): skills
 - [Icon Design](https://github.com/Jaksenc/icon-design): skills
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills): skills

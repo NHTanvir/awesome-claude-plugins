@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 61,
+  "count": 64,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -529,6 +529,26 @@
       "blurb": "Runs tools in a sandbox and stores long output in a local index instead of the context window."
     },
     {
+      "slug": "corpusiq-skills",
+      "name": "CorpusIQ Skills",
+      "repo": "https://github.com/CorpusIQ/corpusiq-claude-skills",
+      "path": ".",
+      "kind": "marketplace",
+      "install": [
+        "claude plugin marketplace add CorpusIQ/corpusiq-claude-skills"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "marketplaces",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Five skills that pull business numbers from the user's connected sources and cite them."
+    },
+    {
       "slug": "deepeval",
       "name": "DeepEval",
       "repo": "https://github.com/confident-ai/deepeval",
@@ -700,6 +720,49 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Fetches Greptile's pull request review comments, fixes them and asks for another review."
+    },
+    {
+      "slug": "halthook",
+      "name": "halthook",
+      "repo": "https://github.com/DLAte-1201/halthook",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add DLAte-1201/halthook",
+        "claude plugin install halthook@halthook"
+      ],
+      "components": [
+        "hooks"
+      ],
+      "category": "security",
+      "runs_code": true,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Hooks that deny deletes git cannot undo, reads of .env files and keys, and claims of passing tests when nothing ran."
+    },
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "repo": "https://github.com/healthvietnam/healthvietnam.com",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add healthvietnam/healthvietnam.com",
+        "claude plugin install health-vietnam@healthvietnam-skills"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Five medical, lab, and nutrition skills plus a read-only remote MCP server for 60 clinical calculators and 52 health quizzes."
     },
     {
       "slug": "hippo-memory",
