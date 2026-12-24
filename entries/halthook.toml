@@ -1,0 +1,12 @@
+name = "halthook"
+repo = "https://github.com/DLAte-1201/halthook"
+kind = "plugin"
+path = "."
+install = [
+  "claude plugin marketplace add DLAte-1201/halthook",
+  "claude plugin install halthook@halthook",
+]
+components = ["hooks"]
+category = "security"
+blurb = "Hooks that deny deletes git cannot undo, reads of .env files and keys, and claims of passing tests when nothing ran."
+maintainer = false
