@@ -1,0 +1,11 @@
+name = "GSC PAP"
+repo = "https://github.com/aliarifsoydas/gsc-pap-claude-plugin"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add aliarifsoydas/gsc-pap-claude-plugin",
+  "claude plugin install gsc-pap@gsc-pap",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Six SEO skills and a hosted server for your own Search Console, GA4 and Bing data."
+maintainer = false
