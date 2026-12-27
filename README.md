@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**54 plugins and 15 marketplaces**, last checked on 2026-12-23.
+**55 plugins and 15 marketplaces**, last checked on 2026-12-23.
 
 ## Contents
 
@@ -71,6 +71,7 @@ Review changes, measure speed and test model output.
 - [Brooks Lint](https://github.com/hyhmrright/brooks-lint) - Reviews pull requests, architecture, technical debt and tests, citing classic engineering books for each finding. Install: `claude plugin marketplace add hyhmrright/brooks-lint`, then `claude plugin install brooks-lint@brooks-lint-marketplace`. MIT, skills + commands + hooks + bin, **runs code**.
 - [CodSpeed](https://github.com/CodSpeedHQ/codspeed) - Benchmarks code with CodSpeed, reads the profile and helps remove slow paths. Install: `claude plugin marketplace add CodSpeedHQ/codspeed`, then `claude plugin install codspeed@codspeed-plugin-marketplace`. Apache-2.0, skills + mcp-hosted, no code.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Adds DeepEval test cases, datasets and tracing to an app that calls a language model. Install: `claude plugin marketplace add confident-ai/deepeval`, then `claude plugin install deepeval@deepeval-plugins`. Apache-2.0, skills, no code.
+- [Get MCP Found](https://github.com/ChrisWu132/get-mcp-found/tree/HEAD/plugins/get-mcp-found) - Tests whether AI agents find, pick and call your MCP server, then helps fix its name, tool descriptions and listings. Install: `claude plugin marketplace add ChrisWu132/get-mcp-found`, then `claude plugin install get-mcp-found@anvol-get-mcp-found`. skills, no code.
 - [Greptile](https://github.com/greptileai/skills/tree/HEAD/plugins/greptile) - Fetches Greptile's pull request review comments, fixes them and asks for another review. Install: `claude plugin marketplace add greptileai/skills`, then `claude plugin install greptile@greptile-plugin`. MIT, skills + mcp-hosted, no code.
 
 ## Security

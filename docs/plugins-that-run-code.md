@@ -60,6 +60,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Firecrawl](https://github.com/firecrawl/firecrawl-claude-plugin): skills, commands, mcp-hosted
 - [Floorplan](https://github.com/haydenschmitty/floorplan): skills
 - [Fluent Korean](https://github.com/snflkd/fluent-korean/tree/HEAD/plugins/fluent-korean): output-styles
+- [Get MCP Found](https://github.com/ChrisWu132/get-mcp-found/tree/HEAD/plugins/get-mcp-found): skills
 - [Greptile](https://github.com/greptileai/skills/tree/HEAD/plugins/greptile): skills, mcp-hosted
 - [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin): skills, mcp-hosted
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): skills, mcp-hosted

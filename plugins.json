@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 69,
+  "count": 70,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -720,6 +720,27 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Output style for clear Korean answers, with or without the coding instructions."
+    },
+    {
+      "slug": "get-mcp-found",
+      "name": "Get MCP Found",
+      "repo": "https://github.com/ChrisWu132/get-mcp-found",
+      "path": "plugins/get-mcp-found",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add ChrisWu132/get-mcp-found",
+        "claude plugin install get-mcp-found@anvol-get-mcp-found"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "quality",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Tests whether AI agents find, pick and call your MCP server, then helps fix its name, tool descriptions and listings."
     },
     {
       "slug": "greptile",
