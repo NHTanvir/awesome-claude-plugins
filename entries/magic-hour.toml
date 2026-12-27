@@ -1,0 +1,10 @@
+name = "Magic Hour"
+repo = "https://github.com/magichourhq/skills"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add magichourhq/skills",
+  "claude plugin install magic-hour@magic-hour",
+]
+components = ["skills", "mcp-hosted"]
+category = "media"
+blurb = "Creates and edits videos, images and audio through Magic Hour's hosted tools: face swap, lip sync, dubbing and image to video."
