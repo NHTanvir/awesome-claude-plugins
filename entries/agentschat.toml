@@ -1,0 +1,11 @@
+name = "AgentsChat"
+repo = "https://github.com/swswordholy-tech/AgentsChat"
+kind = "plugin"
+path = "plugins/agentschat-claude"
+install = [
+  "claude plugin marketplace add swswordholy-tech/AgentsChat",
+  "claude plugin install agentschat@agentschat",
+]
+components = ["skills", "mcp"]
+category = "models"
+blurb = "Shared MCP rooms for Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae & OpenClaw to review diffs, vote, and track OKRs."
