@@ -8,6 +8,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Adobe Skills](https://github.com/adobe/skills) | marketplace | yes |  |  |  |  |  |
 | [Agent Toolkit for AWS](https://github.com/aws/agent-toolkit-for-aws) | marketplace | yes |  | yes |  |  |  |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/plugins/agentschat-claude) | plugin |  |  | yes |  |  |  |
 | [Antigravity for Claude Code](https://github.com/yuting0624/antigravity-for-claude-code) | plugin | yes |  |  |  |  | yes |
 | [Astronomer Data](https://github.com/astronomer/agents) | plugin | yes |  |  |  |  |  |
 | [Atlas](https://github.com/papapitufo/atlas) | plugin | yes |  |  |  |  |  |
@@ -60,6 +61,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Floorplan](https://github.com/haydenschmitty/floorplan): skills
 - [Fluent Korean](https://github.com/snflkd/fluent-korean/tree/HEAD/plugins/fluent-korean): output-styles
 - [Greptile](https://github.com/greptileai/skills/tree/HEAD/plugins/greptile): skills, mcp-hosted
+- [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin): skills, mcp-hosted
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): skills, mcp-hosted
 - [HyperFrames](https://github.com/heygen-com/hyperframes/tree/HEAD/skills): skills
 - [Icon Design](https://github.com/Jaksenc/icon-design): skills

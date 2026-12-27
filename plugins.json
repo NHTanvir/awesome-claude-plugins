@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 65,
+  "count": 67,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -48,6 +48,28 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "AWS's plugins for building, deploying and running applications, data pipelines and agents on its cloud."
+    },
+    {
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "repo": "https://github.com/swswordholy-tech/AgentsChat",
+      "path": "plugins/agentschat-claude",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add swswordholy-tech/AgentsChat",
+        "claude plugin install agentschat@agentschat"
+      ],
+      "components": [
+        "skills",
+        "mcp"
+      ],
+      "category": "models",
+      "runs_code": true,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Shared MCP rooms for Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae & OpenClaw to review diffs, vote, and track OKRs."
     },
     {
       "slug": "agy-staff",
@@ -720,6 +742,28 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Fetches Greptile's pull request review comments, fixes them and asks for another review."
+    },
+    {
+      "slug": "gsc-pap",
+      "name": "GSC PAP",
+      "repo": "https://github.com/aliarifsoydas/gsc-pap-claude-plugin",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add aliarifsoydas/gsc-pap-claude-plugin",
+        "claude plugin install gsc-pap@gsc-pap"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Six SEO skills and a hosted server for your own Search Console, GA4 and Bing data."
     },
     {
       "slug": "halthook",

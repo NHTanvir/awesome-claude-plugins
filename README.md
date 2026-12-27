@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**50 plugins and 15 marketplaces**, last checked on 2026-12-23.
+**52 plugins and 15 marketplaces**, last checked on 2026-12-23.
 
 ## Contents
 
@@ -103,6 +103,7 @@ Find code and see how a codebase fits together.
 
 Hand a task to another vendor's coding agent from Claude Code.
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/plugins/agentschat-claude) - Shared MCP rooms for Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae & OpenClaw to review diffs, vote, and track OKRs. Install: `claude plugin marketplace add swswordholy-tech/AgentsChat`, then `claude plugin install agentschat@agentschat`. skills + mcp, **runs code**.
 - [Agy Staff](https://github.com/keli-wen/agy-staff) - Runs Google's Antigravity CLI as a researcher, reviewer or implementer for Claude Code. Install: `claude plugin marketplace add keli-wen/agy-staff`, then `claude plugin install agy@agy-staff`. MIT, skills, no code.
 - [Antigravity for Claude Code](https://github.com/yuting0624/antigravity-for-claude-code) - Keeps design and checks with Claude and sends bulk work such as tests and migrations to Gemini. Install: `claude plugin marketplace add yuting0624/antigravity-for-claude-code`, then `claude plugin install antigravity@antigravity-for-claude-code`. MIT, skills + commands + agents + hooks + bin, **runs code**.
 - [Claude Council](https://github.com/hex/claude-council) - Asks several coding agents the same question in parallel and shows the answers side by side. Install: `claude plugin marketplace add hex/claude-marketplace`, then `claude plugin install claude-council@hex-plugins`. MIT, skills + commands + agents + hooks + mods, **runs code**.
@@ -115,6 +116,7 @@ Plugins made by a vendor or project for its own product. Most connect Claude to 
 - [Atlassian](https://github.com/atlassian/atlassian-mcp-server) - Searches and edits Jira and Confluence through Atlassian's hosted MCP server. Install: `claude plugin marketplace add atlassian/atlassian-mcp-server`, then `claude plugin install atlassian@atlassian`. Apache-2.0, skills + mcp-hosted, no code.
 - [Cloudflare](https://github.com/cloudflare/skills) - Cloudflare's advice for Workers, the Agents SDK and storage, with its MCP server. Install: `claude plugin marketplace add cloudflare/skills`, then `claude plugin install cloudflare@cloudflare`. Apache-2.0, skills + mcp-hosted, no code.
 - [DuckDB Skills](https://github.com/duckdb/duckdb-skills) - Reads data files with DuckDB, queries attached databases and searches the DuckDB docs. Install: `claude plugin marketplace add duckdb/duckdb-skills`, then `claude plugin install duckdb-skills@duckdb-skills`. MIT, skills, no code.
+- [GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) - Six SEO skills and a hosted server for your own Search Console, GA4 and Bing data. Install: `claude plugin marketplace add aliarifsoydas/gsc-pap-claude-plugin`, then `claude plugin install gsc-pap@gsc-pap`. skills + mcp-hosted, no code.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Five medical, lab, and nutrition skills plus a read-only remote MCP server for 60 clinical calculators and 52 health quizzes. Install: `claude plugin marketplace add healthvietnam/healthvietnam.com`, then `claude plugin install health-vietnam@healthvietnam-skills`. skills + mcp-hosted, no code.
 - [Microsoft Learn](https://github.com/MicrosoftDocs/mcp) - Searches Microsoft's documentation and code samples for Azure, .NET and Windows without a login. Install: `claude plugin marketplace add MicrosoftDocs/mcp`, then `claude plugin install microsoft-docs@microsoft-docs-marketplace`. CC-BY-4.0, skills + mcp-hosted, no code.
 - [Notion](https://github.com/makenotion/claude-code-notion-plugin) - Notion's skills, slash commands and MCP server for searching and editing a workspace. Install: `claude plugin marketplace add makenotion/claude-code-notion-plugin`, then `claude plugin install notion-workspace-plugin@notion-plugin-marketplace`. MIT, skills + commands + mcp-hosted, no code.
