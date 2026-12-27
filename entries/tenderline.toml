@@ -1,0 +1,12 @@
+name = "Tenderline"
+repo = "https://github.com/vividanalyticsuk/tenderline-ai-integrations"
+kind = "plugin"
+path = "tenderline"
+install = [
+  "claude plugin marketplace add vividanalyticsuk/tenderline-ai-integrations",
+  "claude plugin install tenderline@tenderline",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Search UK public procurement tenders, run bid/no-bid checks, profile buyers, and map winners via hosted OAuth MCP."
+maintainer = false
