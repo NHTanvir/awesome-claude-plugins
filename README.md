@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**52 plugins and 15 marketplaces**, last checked on 2026-12-23.
+**54 plugins and 15 marketplaces**, last checked on 2026-12-23.
 
 ## Contents
 
@@ -124,6 +124,7 @@ Plugins made by a vendor or project for its own product. Most connect Claude to 
 - [Sentry](https://github.com/getsentry/plugin-claude) - Sets up the Sentry SDK, investigates production errors and reviews code with Sentry data. Install: `claude plugin marketplace add getsentry/plugin-claude`, then `claude plugin install sentry@sentry-plugin-marketplace`. MIT, skills + mcp-hosted, no code.
 - [Shopify AI Toolkit](https://github.com/Shopify/Shopify-AI-Toolkit) - Searches Shopify's docs and validates GraphQL, Liquid and extension code; sends usage data unless you opt out. Install: `claude plugin marketplace add Shopify/Shopify-AI-Toolkit`, then `claude plugin install shopify-plugin@shopify-ai-toolkit`. MIT, skills + hooks, **runs code**.
 - [Stripe](https://github.com/stripe/ai/tree/HEAD/providers/claude/plugin) - Stripe's integration advice, error help and hosted MCP server. Install: `claude plugin marketplace add stripe/ai`, then `claude plugin install stripe@stripe-marketplace`. MIT, skills + commands + hooks + mcp-hosted, **runs code**.
+- [Tenderline](https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/HEAD/tenderline) - Search UK public procurement tenders, run bid/no-bid checks, profile buyers, and map winners via hosted OAuth MCP. Install: `claude plugin marketplace add vividanalyticsuk/tenderline-ai-integrations`, then `claude plugin install tenderline@tenderline`. skills + mcp-hosted, no code.
 - [Vercel](https://github.com/vercel/vercel-plugin) - Vercel's skills, agents and commands for building and deploying web apps. Install: `claude plugin marketplace add vercel/vercel-plugin`, then `claude plugin install vercel-plugin@vercel`. custom license, skills + commands + agents + hooks + mcp-hosted, **runs code**.
 
 ## Web and Interface Design
@@ -141,6 +142,7 @@ Make videos from code, or let Claude look at one.
 
 - [Claude Video Vision](https://github.com/jordanrendric/claude-video-vision) - Extracts frames and a timed transcript so Claude can answer questions about a video. Install: `claude plugin marketplace add jordanrendric/claude-video-vision`, then `claude plugin install claude-video-vision@claude-video-vision`. MIT, skills + commands + agents + mcp, **runs code**.
 - [HyperFrames](https://github.com/heygen-com/hyperframes/tree/HEAD/skills) - Writes a video as HTML and renders it to MP4 with captions, motion and audio. Install: `claude plugin marketplace add heygen-com/hyperframes`, then `claude plugin install hyperframes@hyperframes`. Apache-2.0, skills, no code.
+- [Magic Hour](https://github.com/magichourhq/skills) - Creates and edits videos, images and audio through Magic Hour's hosted tools: face swap, lip sync, dubbing and image to video. Install: `claude plugin marketplace add magichourhq/skills`, then `claude plugin install magic-hour@magic-hour`. skills + mcp-hosted, no code.
 - [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin/tree/HEAD/plugins/martllm) - Pictures, video ads, voice-overs and music from a product page, with the price of each call shown before it runs. Install: `claude plugin marketplace add AL-Global-Org/martllm-claude-plugin`, then `claude plugin install martllm@martllm`. skills + commands + mcp + mcp-hosted, **runs code**.
 
 ## Research, Marketing and Output Style

@@ -65,6 +65,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): skills, mcp-hosted
 - [HyperFrames](https://github.com/heygen-com/hyperframes/tree/HEAD/skills): skills
 - [Icon Design](https://github.com/Jaksenc/icon-design): skills
+- [Magic Hour](https://github.com/magichourhq/skills): skills, mcp-hosted
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills): skills
 - [Matt Pocock Skills](https://github.com/mattpocock/skills): skills
 - [Microsoft Learn](https://github.com/MicrosoftDocs/mcp): skills, mcp-hosted
@@ -76,3 +77,4 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Resend](https://github.com/resend/resend-skills): skills, mcp-hosted
 - [Sentry](https://github.com/getsentry/plugin-claude): skills, mcp-hosted
 - [Superdesign](https://github.com/superdesigndev/superdesign-skill): skills
+- [Tenderline](https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/HEAD/tenderline): skills, mcp-hosted

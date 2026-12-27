@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 67,
+  "count": 69,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -963,6 +963,28 @@
       "blurb": "Draws a live map beside the chat with each tool call, hook and skill as it runs."
     },
     {
+      "slug": "magic-hour",
+      "name": "Magic Hour",
+      "repo": "https://github.com/magichourhq/skills",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add magichourhq/skills",
+        "claude plugin install magic-hour@magic-hour"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "media",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Creates and edits videos, images and audio through Magic Hour's hosted tools: face swap, lip sync, dubbing and image to video."
+    },
+    {
       "slug": "marketing-skills",
       "name": "Marketing Skills",
       "repo": "https://github.com/coreyhaines31/marketingskills",
@@ -1402,6 +1424,28 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Skills that make Claude brainstorm, plan, write tests first and debug step by step."
+    },
+    {
+      "slug": "tenderline",
+      "name": "Tenderline",
+      "repo": "https://github.com/vividanalyticsuk/tenderline-ai-integrations",
+      "path": "tenderline",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add vividanalyticsuk/tenderline-ai-integrations",
+        "claude plugin install tenderline@tenderline"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Search UK public procurement tenders, run bid/no-bid checks, profile buyers, and map winners via hosted OAuth MCP."
     },
     {
       "slug": "trail-of-bits-skills",
