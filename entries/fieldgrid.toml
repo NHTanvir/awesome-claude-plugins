@@ -6,6 +6,6 @@ install = [
   "claude plugin marketplace add fieldgridapi/fieldgrid-mcp",
   "claude plugin install fieldgrid@fieldgrid",
 ]
-components = ["skills", "mcp-hosted"]
+components = ["skills", "bin", "mcp-hosted"]
 category = "services"
 blurb = "18 read-only public web data tools (App Store, Play, Shopify, ATS jobs, YC, HN, CWS, Bluesky) via key-free remote MCP and 3 skills."
