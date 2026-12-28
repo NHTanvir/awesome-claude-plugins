@@ -1,0 +1,11 @@
+name = "Grades.com Reviews"
+repo = "https://github.com/smart-sites/grades-reviews-mcp"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add smart-sites/grades-reviews-mcp",
+  "claude plugin install grades-reviews@grades",
+]
+components = ["skills", "mcp-hosted"]
+category = "services"
+blurb = "Connects Claude Code to the hosted Grades.com Reviews MCP to read reviews, draft replies you confirm and send review requests."
+maintainer = false
