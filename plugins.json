@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "count": 70,
   "plugins": [
     {
@@ -66,9 +66,9 @@
       "category": "models",
       "runs_code": true,
       "plugins": null,
-      "license": null,
+      "license": "Apache-2.0",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Shared MCP rooms for Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae & OpenClaw to review diffs, vote, and track OKRs."
     },
     {
@@ -564,10 +564,10 @@
       ],
       "category": "marketplaces",
       "runs_code": false,
-      "plugins": null,
-      "license": null,
+      "plugins": 5,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Five skills that pull business numbers from the user's connected sources and cite them."
     },
     {
@@ -737,9 +737,9 @@
       "category": "quality",
       "runs_code": false,
       "plugins": null,
-      "license": null,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Tests whether AI agents find, pick and call your MCP server, then helps fix its name, tool descriptions and listings."
     },
     {
@@ -781,9 +781,9 @@
       "category": "services",
       "runs_code": false,
       "plugins": null,
-      "license": null,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Six SEO skills and a hosted server for your own Search Console, GA4 and Bing data."
     },
     {
@@ -802,9 +802,9 @@
       "category": "security",
       "runs_code": true,
       "plugins": null,
-      "license": null,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Hooks that deny deletes git cannot undo, reads of .env files and keys, and claims of passing tests when nothing ran."
     },
     {
@@ -824,9 +824,9 @@
       "category": "services",
       "runs_code": false,
       "plugins": null,
-      "license": null,
+      "license": "NOASSERTION",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Five medical, lab, and nutrition skills plus a read-only remote MCP server for 60 clinical calculators and 52 health quizzes."
     },
     {
@@ -1000,9 +1000,9 @@
       "category": "media",
       "runs_code": false,
       "plugins": null,
-      "license": null,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Creates and edits videos, images and audio through Magic Hour's hosted tools: face swap, lip sync, dubbing and image to video."
     },
     {
@@ -1045,9 +1045,9 @@
       "category": "media",
       "runs_code": true,
       "plugins": null,
-      "license": null,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Pictures, video ads, voice-overs and music from a product page, with the price of each call shown before it runs."
     },
     {
@@ -1463,9 +1463,9 @@
       "category": "services",
       "runs_code": false,
       "plugins": null,
-      "license": null,
+      "license": "MIT",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Search UK public procurement tenders, run bid/no-bid checks, profile buyers, and map winners via hosted OAuth MCP."
     },
     {

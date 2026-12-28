@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "entries": {
     "adobe-skills": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T06:34:20Z",
+      "pushed_at": "2026-12-28T13:51:59Z",
       "components": [
         "skills",
         "hooks",
@@ -16,7 +16,7 @@
     },
     "agent-toolkit-for-aws": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T06:41:18Z",
+      "pushed_at": "2026-12-28T15:32:21Z",
       "components": [
         "skills",
         "commands",
@@ -30,6 +30,16 @@
       "remote_plugins": 0,
       "state": "ok"
     },
+    "agentschat": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-27T15:32:37Z",
+      "components": [
+        "skills",
+        "mcp"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
     "agy-staff": {
       "license": "MIT",
       "pushed_at": "2026-12-19T20:20:16Z",
@@ -41,7 +51,7 @@
     },
     "antigravity-for-claude-code": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T00:12:03Z",
+      "pushed_at": "2026-12-28T00:11:40Z",
       "components": [
         "skills",
         "commands",
@@ -65,7 +75,7 @@
     },
     "atlas": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T03:41:52Z",
+      "pushed_at": "2026-12-28T04:24:10Z",
       "components": [
         "skills",
         "hooks"
@@ -85,7 +95,7 @@
     },
     "azure-skills": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T17:36:47Z",
+      "pushed_at": "2026-12-28T11:04:00Z",
       "components": [
         "skills",
         "hooks",
@@ -99,7 +109,7 @@
     },
     "brooks-lint": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T01:03:04Z",
+      "pushed_at": "2026-12-28T11:34:14Z",
       "components": [
         "skills",
         "commands",
@@ -111,7 +121,7 @@
     },
     "cc-safety-net": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T07:24:10Z",
+      "pushed_at": "2026-12-28T16:01:59Z",
       "components": [
         "skills",
         "hooks"
@@ -121,7 +131,7 @@
     },
     "chrome-devtools": {
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-23T07:20:29Z",
+      "pushed_at": "2026-12-28T15:05:18Z",
       "components": [
         "skills",
         "mcp"
@@ -131,7 +141,7 @@
     },
     "claude-code-hooks": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T03:29:38Z",
+      "pushed_at": "2026-12-28T06:42:21Z",
       "components": [
         "skills",
         "hooks"
@@ -143,7 +153,7 @@
     },
     "claude-code-workflows": {
       "license": "MIT",
-      "pushed_at": "2026-12-17T05:51:33Z",
+      "pushed_at": "2026-12-23T21:06:50Z",
       "components": [
         "skills",
         "agents"
@@ -168,7 +178,7 @@
     },
     "claude-for-legal": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-16T17:05:42Z",
+      "pushed_at": "2026-12-28T05:03:17Z",
       "components": [
         "skills",
         "agents",
@@ -181,7 +191,7 @@
     },
     "claude-mem": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T08:03:34Z",
+      "pushed_at": "2026-12-28T15:44:37Z",
       "components": [
         "skills",
         "hooks",
@@ -193,7 +203,7 @@
     },
     "claude-plugins-official": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T21:20:22Z",
+      "pushed_at": "2026-12-25T18:39:54Z",
       "components": [
         "skills",
         "commands",
@@ -245,7 +255,7 @@
     },
     "cocoindex-code": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-22T05:24:50Z",
+      "pushed_at": "2026-12-23T20:09:29Z",
       "components": [
         "skills",
         "hooks",
@@ -256,7 +266,7 @@
     },
     "codspeed": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-22T22:40:30Z",
+      "pushed_at": "2026-12-23T11:59:14Z",
       "components": [
         "skills",
         "mcp-hosted"
@@ -266,7 +276,7 @@
     },
     "context-mode": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-23T03:26:11Z",
+      "pushed_at": "2026-12-28T03:29:00Z",
       "components": [
         "skills",
         "hooks",
@@ -275,9 +285,20 @@
       "runs_code": true,
       "state": "ok"
     },
+    "corpusiq-skills": {
+      "license": "MIT",
+      "pushed_at": "2026-12-23T14:06:56Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "plugins": 5,
+      "remote_plugins": 0,
+      "state": "ok"
+    },
     "deepeval": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T08:12:12Z",
+      "pushed_at": "2026-12-27T05:54:08Z",
       "components": [
         "skills"
       ],
@@ -295,7 +316,7 @@
     },
     "elephant-goldfish-model": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-22T21:46:05Z",
+      "pushed_at": "2026-12-27T13:32:53Z",
       "components": [
         "skills",
         "agents"
@@ -342,9 +363,47 @@
       "runs_code": false,
       "state": "ok"
     },
+    "get-mcp-found": {
+      "license": "MIT",
+      "pushed_at": "2026-12-24T13:41:24Z",
+      "components": [
+        "skills"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
     "greptile": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T02:45:55Z",
+      "pushed_at": "2026-12-28T08:38:40Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "gsc-pap": {
+      "license": "MIT",
+      "pushed_at": "2026-12-25T21:42:42Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
+    "halthook": {
+      "license": "MIT",
+      "pushed_at": "2026-12-28T03:59:25Z",
+      "components": [
+        "hooks"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
+    "health-vietnam": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T09:59:01Z",
       "components": [
         "skills",
         "mcp-hosted"
@@ -354,7 +413,7 @@
     },
     "hippo-memory": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T08:11:02Z",
+      "pushed_at": "2026-12-28T15:58:17Z",
       "components": [
         "skills",
         "hooks",
@@ -365,7 +424,7 @@
     },
     "hyperframes": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T07:37:44Z",
+      "pushed_at": "2026-12-28T15:48:52Z",
       "components": [
         "skills"
       ],
@@ -408,7 +467,7 @@
     },
     "last-30-days": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T06:28:18Z",
+      "pushed_at": "2026-12-28T06:36:43Z",
       "components": [
         "skills",
         "hooks"
@@ -418,25 +477,47 @@
     },
     "lot-map": {
       "license": "MIT",
-      "pushed_at": "2026-12-23T06:57:37Z",
+      "pushed_at": "2026-12-23T16:21:04Z",
       "components": [
         "mods"
       ],
       "runs_code": true,
       "state": "ok"
     },
+    "magic-hour": {
+      "license": "MIT",
+      "pushed_at": "2026-12-28T14:02:41Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
     "marketing-skills": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T00:21:22Z",
+      "pushed_at": "2026-12-25T20:59:32Z",
       "components": [
         "skills"
       ],
       "runs_code": false,
       "state": "ok"
     },
+    "martllm": {
+      "license": "MIT",
+      "pushed_at": "2026-12-25T12:57:02Z",
+      "components": [
+        "skills",
+        "commands",
+        "mcp",
+        "mcp-hosted"
+      ],
+      "runs_code": true,
+      "state": "ok"
+    },
     "matt-pocock-skills": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T11:32:25Z",
+      "pushed_at": "2026-12-27T21:34:04Z",
       "components": [
         "skills"
       ],
@@ -484,7 +565,7 @@
     },
     "nvidia-skills": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T23:10:00Z",
+      "pushed_at": "2026-12-28T11:10:19Z",
       "components": [
         "skills",
         "hooks"
@@ -526,7 +607,7 @@
     },
     "resend": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T17:58:16Z",
+      "pushed_at": "2026-12-28T11:26:51Z",
       "components": [
         "skills",
         "mcp-hosted"
@@ -552,7 +633,7 @@
     },
     "semgrep": {
       "license": "other",
-      "pushed_at": "2026-12-22T00:22:29Z",
+      "pushed_at": "2026-12-23T18:51:49Z",
       "components": [
         "skills",
         "hooks",
@@ -583,7 +664,7 @@
     },
     "sonarqube": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-22T16:15:28Z",
+      "pushed_at": "2026-12-28T08:53:49Z",
       "components": [
         "skills",
         "agents",
@@ -594,7 +675,7 @@
     },
     "stripe": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T02:16:08Z",
+      "pushed_at": "2026-12-24T20:11:38Z",
       "components": [
         "skills",
         "commands",
@@ -615,7 +696,7 @@
     },
     "superpowers": {
       "license": "MIT",
-      "pushed_at": "2026-12-18T17:52:18Z",
+      "pushed_at": "2026-12-25T21:18:50Z",
       "components": [
         "skills",
         "hooks"
@@ -623,9 +704,19 @@
       "runs_code": true,
       "state": "ok"
     },
+    "tenderline": {
+      "license": "MIT",
+      "pushed_at": "2026-12-24T13:38:25Z",
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "runs_code": false,
+      "state": "ok"
+    },
     "trail-of-bits-skills": {
       "license": "CC-BY-SA-4.0",
-      "pushed_at": "2026-12-17T16:36:14Z",
+      "pushed_at": "2026-12-23T13:44:49Z",
       "components": [
         "skills",
         "commands",
@@ -641,7 +732,7 @@
     },
     "vercel": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-22T12:05:44Z",
+      "pushed_at": "2026-12-28T10:01:23Z",
       "components": [
         "skills",
         "commands",
@@ -664,7 +755,7 @@
     },
     "wshobson-agents": {
       "license": "MIT",
-      "pushed_at": "2026-12-22T22:28:21Z",
+      "pushed_at": "2026-12-28T01:06:30Z",
       "components": [
         "skills",
         "commands",
