@@ -23,6 +23,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 | [Claude-Mem](https://github.com/thedotmack/claude-mem/tree/HEAD/plugin) | plugin | yes | yes | yes |  |  |  |
 | [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) | plugin | yes |  | yes |  |  |  |
 | [Context Mode](https://github.com/mksglu/context-mode/tree/HEAD/plugins/claude-code) | plugin | yes |  | yes |  |  |  |
+| [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) | plugin |  |  |  |  |  | yes |
 | [halthook](https://github.com/DLAte-1201/halthook) | plugin | yes |  |  |  |  |  |
 | [Hippo Memory](https://github.com/kitfunso/hippo-memory/tree/HEAD/extensions/claude-code-plugin) | plugin | yes |  | yes |  |  |  |
 | [I Have ADHD](https://github.com/ayghri/i-have-adhd) | plugin | yes |  |  |  |  |  |

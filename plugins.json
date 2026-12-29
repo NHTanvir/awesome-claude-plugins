@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 70,
+  "count": 71,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -655,6 +655,29 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Web search, page content and multi-step research through Exa's MCP server."
+    },
+    {
+      "slug": "fieldgrid",
+      "name": "FieldGrid",
+      "repo": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add fieldgridapi/fieldgrid-mcp",
+        "claude plugin install fieldgrid@fieldgrid"
+      ],
+      "components": [
+        "skills",
+        "bin",
+        "mcp-hosted"
+      ],
+      "category": "services",
+      "runs_code": true,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "18 read-only public web data tools (App Store, Play, Shopify, ATS jobs, YC, HN, CWS, Bluesky) via key-free remote MCP and 3 skills."
     },
     {
       "slug": "firecrawl",
