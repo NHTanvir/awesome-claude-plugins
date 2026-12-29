@@ -1,0 +1,11 @@
+name = "BulkPublish"
+repo = "https://github.com/bulkpublish/bulkpublish-ai-toolkit"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add bulkpublish/bulkpublish-ai-toolkit",
+  "claude plugin install bulkpublish@bulkpublish-ai-toolkit",
+]
+components = ["skills", "mcp-hosted"]
+category = "writing"
+blurb = "Schedules and publishes social media posts across 15 networks, manages media and reads analytics through the hosted BulkPublish MCP server."
+maintainer = false
