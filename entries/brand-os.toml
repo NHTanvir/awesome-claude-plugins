@@ -9,4 +9,4 @@ install = [
 components = ["skills", "agents"]
 category = "design"
 blurb = "Living brand system: discovery, decision filtering, on-voice writing, visual identity, tokens, and DESIGN.md."
-maintainer = false
+maintainer = true
