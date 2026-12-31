@@ -1,0 +1,12 @@
+name = "Breaking Changes Check"
+repo = "https://github.com/whereisdw/claude-code-breaking-changes"
+kind = "plugin"
+path = "."
+install = [
+  "claude plugin marketplace add whereisdw/claude-code-breaking-changes",
+  "claude plugin install breaking-changes-check@late-edition",
+]
+components = ["skills"]
+category = "workflow"
+blurb = "Checks Claude Code breaking changes, removals, and changed defaults since your installed version."
+maintainer = false
