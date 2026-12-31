@@ -1,0 +1,12 @@
+name = "ward"
+repo = "https://github.com/whereisdw/ward"
+kind = "plugin"
+path = "."
+install = [
+  "claude plugin marketplace add whereisdw/ward",
+  "claude plugin install ward@ward",
+]
+components = ["skills"]
+category = "security"
+blurb = "Read-only audit of local Claude Code and Codex session logs for secret reads, leaked keys, destructive commands, and network calls."
+maintainer = false
