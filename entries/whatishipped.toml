@@ -1,0 +1,12 @@
+name = "whatishipped"
+repo = "https://github.com/selan-ai/whatishipped"
+kind = "plugin"
+path = "."
+install = [
+  "claude plugin marketplace add selan-ai/whatishipped",
+  "claude plugin install whatishipped@whatishipped",
+]
+components = ["skills"]
+category = "design"
+blurb = "Recreates an iOS or Android app's screens, states, components and journeys from its code, checked against the app's own screenshots."
+maintainer = false
