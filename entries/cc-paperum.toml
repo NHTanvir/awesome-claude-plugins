@@ -1,14 +1,11 @@
 name = "cc-paperum"
-repo = "paperum/cc-paperum"
-description = "Moving panels beside the Claude Code chat that draw what the task is building, zoom into the part changing now, and log progress in plain words."
-category = "Interface & Mods"
+repo = "https://github.com/paperum/cc-paperum"
+kind = "plugin"
+path = "mod"
 install = [
   "claude plugin marketplace add paperum/cc-paperum",
   "claude plugin install cc-paperum@paperum",
 ]
-verified = false
-runs_code = true
-
-[[plugins]]
-name = "cc-paperum"
-path = "mod"
+components = ["mods"]
+category = "interface"
+blurb = "Panels beside the chat that draw what the task builds, zoom into the part that changes and log each step in plain words."
