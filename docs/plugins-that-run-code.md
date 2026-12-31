@@ -24,6 +24,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 | [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) | plugin | yes |  | yes |  |  |  |
 | [Context Mode](https://github.com/mksglu/context-mode/tree/HEAD/plugins/claude-code) | plugin | yes |  | yes |  |  |  |
 | [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) | plugin |  |  |  |  |  | yes |
+| [Flagman](https://github.com/makspost5/Flagman/tree/HEAD/plugin) | plugin | yes |  |  |  |  | yes |
 | [halthook](https://github.com/DLAte-1201/halthook) | plugin | yes |  |  |  |  |  |
 | [Hippo Memory](https://github.com/kitfunso/hippo-memory/tree/HEAD/extensions/claude-code-plugin) | plugin | yes |  | yes |  |  |  |
 | [I Have ADHD](https://github.com/ayghri/i-have-adhd) | plugin | yes |  |  |  |  |  |
@@ -48,6 +49,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 
 - [Agy Staff](https://github.com/keli-wen/agy-staff): skills
 - [Atlassian](https://github.com/atlassian/atlassian-mcp-server): skills, mcp-hosted
+- [BulkPublish](https://github.com/bulkpublish/bulkpublish-ai-toolkit): skills, mcp-hosted
 - [Claude Code Workflows](https://github.com/shinpr/claude-code-workflows): skills, agents
 - [Claude for Legal](https://github.com/anthropics/claude-for-legal): skills, agents, mcp-hosted
 - [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills): skills
@@ -81,3 +83,4 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Sentry](https://github.com/getsentry/plugin-claude): skills, mcp-hosted
 - [Superdesign](https://github.com/superdesigndev/superdesign-skill): skills
 - [Tenderline](https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/HEAD/tenderline): skills, mcp-hosted
+- [whatishipped](https://github.com/selan-ai/whatishipped): skills

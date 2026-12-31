@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 72,
+  "count": 75,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -230,6 +230,28 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Reviews pull requests, architecture, technical debt and tests, citing classic engineering books for each finding."
+    },
+    {
+      "slug": "bulkpublish",
+      "name": "BulkPublish",
+      "repo": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add bulkpublish/bulkpublish-ai-toolkit",
+        "claude plugin install bulkpublish@bulkpublish-ai-toolkit"
+      ],
+      "components": [
+        "skills",
+        "mcp-hosted"
+      ],
+      "category": "writing",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Schedules and publishes social media posts across 15 networks, manages media and reads analytics through the hosted BulkPublish MCP server."
     },
     {
       "slug": "cc-safety-net",
@@ -701,6 +723,29 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Searches the web, developer docs, government sources and papers through Firecrawl's hosted tools."
+    },
+    {
+      "slug": "flagman",
+      "name": "Flagman",
+      "repo": "https://github.com/makspost5/Flagman",
+      "path": "plugin",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add makspost5/Flagman",
+        "claude plugin install flagman@flagman"
+      ],
+      "components": [
+        "skills",
+        "hooks",
+        "bin"
+      ],
+      "category": "workflow",
+      "runs_code": true,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Keeps a dependency graph of a big task run by parallel sessions and shows it in a local web page or on a self-hosted hub."
     },
     {
       "slug": "floorplan",
@@ -1584,6 +1629,27 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Asks for your approach first, lets you decide the design, then writes the code and explains it."
+    },
+    {
+      "slug": "whatishipped",
+      "name": "whatishipped",
+      "repo": "https://github.com/selan-ai/whatishipped",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add selan-ai/whatishipped",
+        "claude plugin install whatishipped@whatishipped"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "design",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Recreates an iOS or Android app's screens, states, components and journeys from its code, checked against the app's own screenshots."
     },
     {
       "slug": "wshobson-agents",

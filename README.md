@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**57 plugins and 15 marketplaces**, last checked on 2026-12-28.
+**60 plugins and 15 marketplaces**, last checked on 2026-12-28.
 
 ## Contents
 
@@ -60,6 +60,7 @@ Repositories that list several plugins. Add one once, then install its plugins b
 Plan, design and build in steps instead of one long prompt.
 
 - [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) - Drafts a design document with full project context, then has reviewers without that context look for gaps. Install: `claude plugin marketplace add google/elephant-goldfish-model`, then `claude plugin install egm@egm`. Apache-2.0, skills + agents, no code.
+- [Flagman](https://github.com/makspost5/Flagman/tree/HEAD/plugin) - Keeps a dependency graph of a big task run by parallel sessions and shows it in a local web page or on a self-hosted hub. Install: `claude plugin marketplace add makspost5/Flagman`, then `claude plugin install flagman@flagman`. skills + hooks + bin, **runs code**.
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Small, separate skills for specs, tickets, test-driven work, code review and domain modelling. Install: `claude plugin marketplace add mattpocock/skills`, then `claude plugin install mattpocock-skills@mattpocock`. MIT, skills, no code.
 - [Modularity](https://github.com/vladikk/modularity) - Designs and reviews module boundaries with the Balanced Coupling model. Install: `claude plugin marketplace add vladikk/modularity`, then `claude plugin install modularity@vladikk-modularity`. custom license, skills, no code.
 - [Superpowers](https://github.com/obra/superpowers) - Skills that make Claude brainstorm, plan, write tests first and debug step by step. Install: `claude plugin marketplace add obra/superpowers`, then `claude plugin install superpowers@superpowers-dev`. MIT, skills + hooks, **runs code**.
@@ -138,6 +139,7 @@ Build, inspect and restyle web pages and icons.
 - [Icon Design](https://github.com/Jaksenc/icon-design) - Matches the icon set an app already uses, fixes off-center SVGs and draws new sets. Install: `claude plugin marketplace add Jaksenc/icon-design`, then `claude plugin install icon-design@icon-design`. MIT, skills, no code.
 - [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) - Browser vendors' advice on current web platform features and their browser support. Install: `claude plugin marketplace add GoogleChrome/modern-web-guidance`, then `claude plugin install modern-web-guidance@googlechrome`. Apache-2.0, skills, no code.
 - [Superdesign](https://github.com/superdesigndev/superdesign-skill) - Finds design references and drafts interface variants on the Superdesign canvas. Install: `claude plugin marketplace add superdesigndev/superdesign-skill`, then `claude plugin install superdesign@superdesign`. MIT, skills, no code.
+- [whatishipped](https://github.com/selan-ai/whatishipped) - Recreates an iOS or Android app's screens, states, components and journeys from its code, checked against the app's own screenshots. Install: `claude plugin marketplace add selan-ai/whatishipped`, then `claude plugin install whatishipped@whatishipped`. skills, no code.
 
 ## Video
 
@@ -152,6 +154,7 @@ Make videos from code, or let Claude look at one.
 
 Search the web, write copy, and change how Claude phrases its answers.
 
+- [BulkPublish](https://github.com/bulkpublish/bulkpublish-ai-toolkit) - Schedules and publishes social media posts across 15 networks, manages media and reads analytics through the hosted BulkPublish MCP server. Install: `claude plugin marketplace add bulkpublish/bulkpublish-ai-toolkit`, then `claude plugin install bulkpublish@bulkpublish-ai-toolkit`. skills + mcp-hosted, no code.
 - [Exa](https://github.com/exa-labs/exa-mcp-server/tree/HEAD/plugins/exa) - Web search, page content and multi-step research through Exa's MCP server. Install: `claude plugin marketplace add exa-labs/exa-mcp-server`, then `claude plugin install exa@exa`. MIT, skills + mcp-hosted, no code.
 - [Firecrawl](https://github.com/firecrawl/firecrawl-claude-plugin) - Searches the web, developer docs, government sources and papers through Firecrawl's hosted tools. Install: `claude plugin marketplace add firecrawl/firecrawl-claude-plugin`, then `claude plugin install firecrawl@firecrawl`. MIT, skills + commands + mcp-hosted, no code.
 - [Fluent Korean](https://github.com/snflkd/fluent-korean/tree/HEAD/plugins/fluent-korean) - Output style for clear Korean answers, with or without the coding instructions. Install: `claude plugin marketplace add snflkd/fluent-korean`, then `claude plugin install fluent-korean@fluent-korean`. MIT, output-styles, no code.
