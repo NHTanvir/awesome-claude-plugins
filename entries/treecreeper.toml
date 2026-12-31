@@ -1,0 +1,12 @@
+name = "Treecreeper"
+repo = "https://github.com/treecreeper-dev/check"
+kind = "plugin"
+path = "plugin"
+install = [
+  "claude plugin marketplace add treecreeper-dev/check",
+  "claude plugin install treecreeper@treecreeper",
+]
+components = ["skills", "commands", "hooks", "mcp"]
+category = "security"
+blurb = "Checks a session's skills, plugins and MCP servers against a dated change history and warns when one is flagged. Needs a free sign-in."
+maintainer = false
