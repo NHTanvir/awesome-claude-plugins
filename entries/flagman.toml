@@ -1,0 +1,12 @@
+name = "Flagman"
+repo = "https://github.com/makspost5/Flagman"
+kind = "plugin"
+path = "plugin"
+install = [
+  "claude plugin marketplace add makspost5/Flagman",
+  "claude plugin install flagman@flagman",
+]
+components = ["skills", "hooks", "bin"]
+category = "workflow"
+blurb = "Keeps a dependency graph of a big task run by parallel sessions and shows it in a local web page or on a self-hosted hub."
+maintainer = false
