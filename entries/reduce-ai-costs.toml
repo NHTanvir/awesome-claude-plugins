@@ -1,0 +1,11 @@
+name = "Reduce AI Costs"
+repo = "https://github.com/cheaper-inference/reduce-ai-costs"
+kind = "plugin"
+install = [
+  "claude plugin marketplace add cheaper-inference/reduce-ai-costs",
+  "claude plugin install reduce-ai-costs@cheaper-inference-costs",
+]
+components = ["skills"]
+category = "services"
+blurb = "Finds LLM calls in source files and compares token usage with Cheaper Inference prices using a local Node.js script."
+maintainer = false
