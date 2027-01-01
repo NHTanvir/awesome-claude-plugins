@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**61 plugins and 15 marketplaces**, last checked on 2026-12-28.
+**62 plugins and 15 marketplaces**, last checked on 2026-12-28.
 
 ## Contents
 
@@ -59,6 +59,7 @@ Repositories that list several plugins. Add one once, then install its plugins b
 
 Plan, design and build in steps instead of one long prompt.
 
+- [Breaking Changes Check](https://github.com/whereisdw/claude-code-breaking-changes) - Checks Claude Code breaking changes, removals, and changed defaults since your installed version. Install: `claude plugin marketplace add whereisdw/claude-code-breaking-changes`, then `claude plugin install breaking-changes-check@late-edition`. skills, no code.
 - [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) - Drafts a design document with full project context, then has reviewers without that context look for gaps. Install: `claude plugin marketplace add google/elephant-goldfish-model`, then `claude plugin install egm@egm`. Apache-2.0, skills + agents, no code.
 - [Flagman](https://github.com/makspost5/Flagman/tree/HEAD/plugin) - Keeps a dependency graph of a big task run by parallel sessions and shows it in a local web page or on a self-hosted hub. Install: `claude plugin marketplace add makspost5/Flagman`, then `claude plugin install flagman@flagman`. skills + hooks + bin, **runs code**.
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) - Small, separate skills for specs, tickets, test-driven work, code review and domain modelling. Install: `claude plugin marketplace add mattpocock/skills`, then `claude plugin install mattpocock-skills@mattpocock`. MIT, skills, no code.

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 76,
+  "count": 77,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -206,6 +206,27 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Microsoft's plugins for deploying to Azure, checking cost, running AKS and reading Azure Monitor data."
+    },
+    {
+      "slug": "breaking-changes-check",
+      "name": "Breaking Changes Check",
+      "repo": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add whereisdw/claude-code-breaking-changes",
+        "claude plugin install breaking-changes-check@late-edition"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "workflow",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Checks Claude Code breaking changes, removals, and changed defaults since your installed version."
     },
     {
       "slug": "brooks-lint",

@@ -49,6 +49,7 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 
 - [Agy Staff](https://github.com/keli-wen/agy-staff): skills
 - [Atlassian](https://github.com/atlassian/atlassian-mcp-server): skills, mcp-hosted
+- [Breaking Changes Check](https://github.com/whereisdw/claude-code-breaking-changes): skills
 - [BulkPublish](https://github.com/bulkpublish/bulkpublish-ai-toolkit): skills, mcp-hosted
 - [Claude Code Workflows](https://github.com/shinpr/claude-code-workflows): skills, agents
 - [Claude for Legal](https://github.com/anthropics/claude-for-legal): skills, agents, mcp-hosted
