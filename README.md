@@ -14,7 +14,7 @@ A plugin adds skills, commands, agents, hooks or MCP servers to [Claude Code](ht
 
 Single skills belong in [awesome-claude-skills](https://github.com/NHTanvir/awesome-claude-skills). No fork? Use the "Add a plugin" issue form.
 
-**60 plugins and 15 marketplaces**, last checked on 2026-12-28.
+**61 plugins and 15 marketplaces**, last checked on 2026-12-28.
 
 ## Contents
 
@@ -83,6 +83,7 @@ Block dangerous commands and find vulnerabilities and secrets in new code.
 - [halthook](https://github.com/DLAte-1201/halthook) - Hooks that deny deletes git cannot undo, reads of .env files and keys, and claims of passing tests when nothing ran. Install: `claude plugin marketplace add DLAte-1201/halthook`, then `claude plugin install halthook@halthook`. MIT, hooks, **runs code**.
 - [Semgrep](https://github.com/semgrep/guardian/tree/HEAD/plugin) - Scans files Claude writes for vulnerabilities, leaked secrets and malicious packages, and asks for fixes. Install: `claude plugin marketplace add semgrep/guardian`, then `claude plugin install semgrep@semgrep-marketplace`. custom license, skills + hooks + mcp, **runs code**.
 - [SonarQube](https://github.com/SonarSource/sonarqube-agent-plugins) - Runs SonarQube analysis, secret scanning and quality gates while Claude edits code. Install: `claude plugin marketplace add SonarSource/sonarqube-agent-plugins`, then `claude plugin install sonarqube@sonar`. custom license, skills + agents + hooks, **runs code**.
+- [ward](https://github.com/whereisdw/ward) - Read-only audit of local Claude Code and Codex session logs for secret reads, leaked keys, destructive commands, and network calls. Install: `claude plugin marketplace add whereisdw/ward`, then `claude plugin install ward@ward`. skills, no code.
 
 ## Memory and Context
 

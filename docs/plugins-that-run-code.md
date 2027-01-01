@@ -83,4 +83,5 @@ Hooks, mods, local MCP servers, LSP servers, monitors and files in `bin/` run as
 - [Sentry](https://github.com/getsentry/plugin-claude): skills, mcp-hosted
 - [Superdesign](https://github.com/superdesigndev/superdesign-skill): skills
 - [Tenderline](https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/HEAD/tenderline): skills, mcp-hosted
+- [ward](https://github.com/whereisdw/ward): skills
 - [whatishipped](https://github.com/selan-ai/whatishipped): skills

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 75,
+  "count": 76,
   "plugins": [
     {
       "slug": "adobe-skills",
@@ -1629,6 +1629,27 @@
       "maintainer": false,
       "health": "ok",
       "blurb": "Asks for your approach first, lets you decide the design, then writes the code and explains it."
+    },
+    {
+      "slug": "ward",
+      "name": "ward",
+      "repo": "https://github.com/whereisdw/ward",
+      "path": ".",
+      "kind": "plugin",
+      "install": [
+        "claude plugin marketplace add whereisdw/ward",
+        "claude plugin install ward@ward"
+      ],
+      "components": [
+        "skills"
+      ],
+      "category": "security",
+      "runs_code": false,
+      "plugins": null,
+      "license": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Read-only audit of local Claude Code and Codex session logs for secret reads, leaked keys, destructive commands, and network calls."
     },
     {
       "slug": "whatishipped",
