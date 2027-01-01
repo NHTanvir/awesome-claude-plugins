@@ -1,0 +1,12 @@
+name = "Pet Peptide Check"
+repo = "https://github.com/PeptidesFor/pet-peptide-check"
+kind = "plugin"
+path = "plugins/pet-peptide-check"
+install = [
+  "claude plugin marketplace add PeptidesFor/pet-peptide-check",
+  "claude plugin install pet-peptide-check@peptides-for-pets",
+]
+components = ["skills", "mcp-hosted"]
+category = "writing"
+blurb = "Checks shops that sell peptides for dogs, cats and horses, and writes a one-page note for the vet."
+maintainer = false
