@@ -1,0 +1,12 @@
+name = "Infron"
+repo = "https://github.com/InfronAI/infron-claude-code-plugin"
+kind = "plugin"
+path = "plugins/infron"
+install = [
+  "claude plugin marketplace add InfronAI/infron-claude-code-plugin",
+  "claude plugin install infron@infron",
+]
+components = ["skills"]
+category = "services"
+blurb = "Four skills for choosing Infron APIs, configuring authentication, sending model and search requests, and tracking media jobs."
+maintainer = false
