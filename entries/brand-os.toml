@@ -1,0 +1,12 @@
+name = "Brand OS"
+repo = "https://github.com/Atmo-Studio/brand-os"
+kind = "plugin"
+path = "."
+install = [
+  "claude plugin marketplace add Atmo-Studio/brand-os",
+  "claude plugin install brand-os@atmo-studio",
+]
+components = ["skills", "agents"]
+category = "design"
+blurb = "Living brand system: discovery, decision filtering, on-voice writing, visual identity, tokens, and DESIGN.md."
+maintainer = true
