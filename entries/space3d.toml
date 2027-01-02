@@ -1,0 +1,12 @@
+name = "Space3d"
+repo = "https://github.com/SpaceCorps/Space3d"
+kind = "plugin"
+path = "src/integrations/claude-code"
+install = [
+  "claude plugin marketplace add SpaceCorps/Space3d",
+  "claude plugin install space3d@space3d",
+]
+components = ["skills"]
+category = "workflow"
+blurb = "Build Rust games, simulate player input and compare screenshots in headless tests."
+maintainer = false
