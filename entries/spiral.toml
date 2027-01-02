@@ -1,0 +1,12 @@
+name = "Spiral"
+repo = "https://github.com/krautdawg/spiral-self-improvement-loops"
+kind = "plugin"
+path = "plugins/spiral"
+install = [
+  "claude plugin marketplace add krautdawg/spiral-self-improvement-loops",
+  "claude plugin install spiral@spiral",
+]
+components = ["skills"]
+category = "workflow"
+blurb = "Finds feedback a repository already collects and ranks up to five self-improvement loops worth building, or says none is."
+maintainer = false
